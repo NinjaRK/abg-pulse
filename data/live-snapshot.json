@@ -1,17 +1,17 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-11-28T10:16:00.065Z",
-  "expiresAt": "2026-11-28T11:46:00.065Z",
+  "generatedAt": "2026-11-28T18:25:06.429Z",
+  "expiresAt": "2026-11-28T19:55:06.429Z",
   "source": {
     "repository": "NinjaRK/abg-pulse",
     "commitSha": "9010adc06f361ad55adb3da21f95519b3a98febb",
     "workflow": "Refresh governed ABG Pulse snapshot",
-    "workflowRunId": "46134340583",
+    "workflowRunId": "46175731928",
     "workflowRunAttempt": "1"
   },
   "window": {
-    "start": "2026-10-29T10:16:00.065Z",
-    "end": "2026-11-28T10:16:00.065Z",
+    "start": "2026-10-29T18:25:06.429Z",
+    "end": "2026-11-28T18:25:06.429Z",
     "lookbackDays": 30
   },
   "events": [
@@ -97,8 +97,8 @@
       "intelligence": {
         "materiality": 100,
         "certainty": 76,
-        "momentum": 79,
-        "trendChange": -100,
+        "momentum": 42,
+        "trendChange": 0,
         "sentiment": 0,
         "mediaTone": 0,
         "publicSentiment": {
@@ -111,11 +111,10 @@
         "reputationImpact": 9,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 79,
-          "p24": 98,
-          "p72": 99,
+          "p6": 70,
+          "p24": 94,
+          "p72": 96,
           "drivers": [
-            "rapid media acceleration",
             "broad independent-source pickup",
             "high strategic or reputation consequence",
             "promoter or senior-leadership involvement"
@@ -130,10 +129,10 @@
       "live": true
     },
     {
-      "id": "live-3h5xht",
-      "headline": "Hindalco reappoints Satish Pai as MD; Mahindra Logistics’ Hemant Sikka named Deputy MD",
-      "summary": "Published coverage across 15 distinct source domains identifies this development concerning Hindalco Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "Coverage is accelerating across independent sources and may become more consequential even if the underlying facts remain unchanged.",
+      "id": "live-n2c3x6",
+      "headline": "Satish Pai to continue as Hindalco MD; Hemant Sikka appointed Deputy MD",
+      "summary": "Published coverage across 12 distinct source domains identifies this development concerning Hindalco Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "Senior-leadership developments can change governance, accountability and external narrative around Hindalco Industries Limited.",
       "bucket": "must",
       "status": "strong",
       "category": "Leadership",
@@ -141,22 +140,13 @@
         "hindalco",
         "satish-pai"
       ],
-      "publishedAt": "2026-11-23T14:10:23.000Z",
+      "publishedAt": "2026-11-23T14:28:06.000Z",
       "updatedAt": "2026-11-27T10:57:35.000Z",
       "sources": [
         {
-          "name": "Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQd0VBX3NubzRDdDF1RlNySHFYc2NyOVE5aTcwS2VXd00xZ0M5R0g0TGxKRjdWSFpZeTNUVE9OVlBmSHUxMXdkM0xVNmZ4b2RBdV9kMTYxbUVRMjhsOEpPcVFSeWowRkJ3LUxHRmNucGpCLUlyaUppTjUzTEJTZGNvTHZEaTFpenpXVG90RFVUQXpJLTRHZTQ2djZ5Q1VPOTFuajFWN3VTZWJGOXlQUlRPV0tBWTRaMjBTd00tM2ptcThmSlVfb1ZDT1AycVplT1NXTDFDakdmS2VoeE5Z?oc=5",
-          "publishedAt": "2026-11-25T04:26:03.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
           "name": "ET Manufacturing",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQTFSb1JsTkdaVXBzLThlVC1SdjU4elNXcHJjR2hCZHhQVXZqQTllMkhqeVZyOThfUE5HR1pzZ2hVZU11OFc3MVUwc20zU1FMejU1eXdPLXJmTnA3TUNoUUZXSFByQTdrM2JpdlpTUWhKNDBQc3R3c3duellPWFZoZFFZZTE0UkdyNWVwWVRVemdxUTQtYk4yaTZYYy05b0pyYjVyQzVuTG5xdWRGSTd2SWR6a094UWQtRm9jMmZ5N25nNVdaVW9OZ25QQWtxQ0dvM3ZOekM2WDRuWWZnbnfSAeMBQVVfeXFMT2hFS2ZWeEYwSjhyRlJpdzFVaThnNm9CR1duUW43bGROMGw4R0s1bUVlSUlqeHdMazFLZDFDNUNKZGt6Z1RwUW9EUWtSVTI5bGl1NHNlSVpBcFFzTzJ5Rk4wWW9VcFVuLW9WcDlLXzUtcGFpLUc5NWZ1SWZPYlZhUmtTTmItUGxfa0tTZ1pwRndMYkRYMWFQN2hQdUtEUk1kRzZhSDlXWlZSZ0NzV0daMnc5c2dzYmpvWHEzeUp2YVFIdDdHNWlwVEVTV2VtNFZOTl9LVGRuM2QwazBqT3RfOHUtSzQ?oc=5",
-          "publishedAt": "2026-11-24T06:22:56.000Z",
+          "publishedAt": "2026-11-24T05:02:07.000Z",
           "tier": 1,
           "provider": "Google News IN-en",
           "channel": "news",
@@ -166,15 +156,6 @@
           "name": "CNBC TV18",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPM1ZCd2tmOGhxNzYzNlhnV1lobFF6cnFoUmM5YmZBb2MtZVpndjY5WFB5Y003ZWh5dDZTVFFPVS10WnVTT3pZdmlyQkViOXItekVXVkhYWER5YWNLRHJBRTNfZnE0aXYzTXloYUJqa2RiR2NRZ2xfcU44WnFVYmVHTlRMVUpWU3dkYUFmTm03NVYwREhnM1FjbTFITTM0Zk0zcUM5aUVGdnFVQXlkU3ZVZ1g0NzB4MVlrbXhfcUUzX1NXQi1QQ3pqMnBoRlVvSVFNaVFwQy10eUNxcXVHUFg4UmNR0gHnAUFVX3lxTE1zY0lpQ2Q4aFlDelNJcEtHMGRVcEFFNjBuUm95bnBtNTEtZGFINFJuQXNKenhpbEhHTXdJRFZDZFVhMXZrN3E1QUlxSlN1NFczak9rWDVQV2RYSC1VWmhPYjdRa1FXbG56bGVNVzRBTWtZZzB6VUxDenBqV3RqYnhIWnNTX3ZqbGZqamtQVEhmdm5LOElnM2s5dXZHSXlhWm12dmZCWmhJaHhrekNZVmQzanV1Rnp3dTlLTFMyaFR4NkVuZVV0MFpTWjNTWnRyZEdIVzhscnJ5cEZXSUNVeFlTQVpqVTBvbw?oc=5",
           "publishedAt": "2026-11-23T15:44:10.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQWGVBdWdlbjFMZkZidWt6d3FCWnhacGpLQy1NMnJpU1l0NDEyQTF0TldOa1I4Q0NnRWNydHFzMzJ4Umo4OEhsaEp2Wm5WbWE2V2toRjFrTV9uZk0xQ0htOEY1UjBQclJmOXA1M2dCRWJKS01waUZ5cWFISjZiZlZDX083SkNidWVWMUVDUU5GTDRFWnFuM1djZFBzYnJpa29Eai1nZzc4amEwakpZb1lBbGNEcnJuYmNOMHBVZ1BaNEJtUW1zY2F5WTd4QUdEX1dhTUtFaXRhQUtDWFRIZm85d2ZqcjJodV8tbnZwRWoxZ1pPSnRfbWtsaWtPTTVBcDlYMmlHbE5MZDQ1dmhtTFJjM9IBlgJBVV95cUxNcHpueHk0Z1VOeHpnRzYxNkxpY1BtNEUtVkx1X1dtWW5US1FEOEI5dVR0eGs4TGJuZkZJaEFpMHk0WW5sM0kyUXhtNGI3WEtDXy1LTDZqNUkyN2c3N1JFZnRMRWxkLVBWWTlzQWZUb1BjX2lYTVIwUmtkUHg5ckxRdzRCeENtMkt5SmhxdVhMUWVzTHVJelZBR0tMaGltbzFLY2hjTnhUMUUyVDZaWXl0VzZfNVBxZWsxdGM0U25jTUw0ZHU5LWZyajZyQmIxbDBIYkFEdE9HQlVWQ1lGMXhiSjA4WTdJckpMcHVnU2xGTUt5andwcGh4RW1TYlhscTQ5ZmJYMHFxLTNWdmV3enpxdFlmckZkUQ?oc=5",
-          "publishedAt": "2026-11-23T14:55:13.000Z",
           "tier": 1,
           "provider": "Google News IN-en",
           "channel": "news",
@@ -244,9 +225,9 @@
           "official": false
         },
         {
-          "name": "Kalkine India",
-          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxORVhjWmd5cTNURUlDVXFUSEduS0RiU1phdnQ0U1FFYVluOHBRVDhPcGdVaktjZ1BkWHVpMHZFWFdvRThNVGNFSFZlV1hCbDBvQUNULU1vMHkwZGR6c0lfY1V4MmJMRWJBUl9MZmNhNDVJWXhhRWtybGNGSW1VMERIYTFYWjZUN0RDX0ZTcFFVVHZOTUFiRjVfVC1rUm0wRGlqb1V1T093OThzNGx6Y3FRYzdpTXpGanpESzBHeTQ3a0ktVzRySFYxRUxRUV9hYVU5VkJNOEpFWmZIeFNib05uRnVWOWhBR1MtZEdCOVRTQ1E5RDNhNFpkZjFJcWhGSUhrUlJXVFFBV2QtU3Y3cjhxZ1VsYi1MTXVlRURhOHVsYnI0aG5oZlFTN2RhTWhWc1IwUXhUeg?oc=5",
-          "publishedAt": "2026-11-24T07:38:00.000Z",
+          "name": "Mining Weekly",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVXNUV3NGRGlGUkI5UWNVOVZGWUxfYjR2NWZ1eUV6MFhrcXJIeDYyQlhyNF9MTC0yTlR1am9PYjQtYW1OVHhNdGdzdFljYm0zRFd0a3RxNk5ZXzVEZFJ4OU9VMmpnWE8zUktRYkI3NVpselREcU5NR3dHWVg2MWFsUFhBeUFFblM2bjNCLXlvTmVTMFp0ZjcweDBvSHhnZkEzNFNWRENJUFhEMFdVS1VnMGREU01HTHFYQTBVTEZaVjBpRnhkMzRHOERyNA?oc=5",
+          "publishedAt": "2026-11-24T07:15:00.000Z",
           "tier": 3,
           "provider": "Google News IN-en",
           "channel": "news",
@@ -255,16 +236,7 @@
         {
           "name": "scanx.trade",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLV8tYjRSaFhZUnh1Y3ljbmotV2JWTmp4eUUwMzFldGhONjNVSXJ6d3pwWTBWdXNJNnFqbnRaUmtsWnBLSGVJRWJDbXZOdDNyVjFZTUpJclgzb2VkVU9LR2ZSVDBDaHRna3FEbFBmZ0Fpbl90dW5fQkNzcmdvOWh3UUFWZUhCZ0hCbnBVSzBZV1lCUlFoMWFDeVlWWWk3T2wwTjZ6bDZ5U25YTWJHdUthNHhNN1ppdjA?oc=5",
-          "publishedAt": "2026-11-24T04:28:21.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "The Week",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYVZ5cUVkd2MxYU13X0tOQUcyME1lcENhaHl0RVNfZXhDZ041cEV2dVU3SUswVTA1QzNheWQ2WWVMTVhQdzJUYUxxUHd4Um5ZRXo0WHU2SjM1cUVRNEZnbnRKa3RYU0YwaDdramNUUDY5V0J6U1FqMHY1YzBzdlBINGJUVDNYaFlwZGw3S2gza2F5Mk9YSEQtT2pHXzBIM3U1MC1SZ2ltT3JDSzhvR2J6VFAyZWNYT0FwcmZvdi03S0ZGWVB3aWdtMXlZUdIB0AFBVV95cUxNb1JFb3cza2tZMjhWUG1STURMT29ZVTg4ZHpQNThHN1VJNk02YVZsWWJWbkFFUDI3eDRVM1E0ZjZFSmFvUVAzeEVfMUp0MmUySU1scWUxV0M4XzBzVkFuOWJwazNyTnVNTFRIU2gtUEV2eWZaSnRybWo1cUgtaEJlQjRsa0E3TlR0TGJjUTNYTWV3X2tsbHRYSmNjT25mekptYlU1aldOcXFIRWV6cHFhWE1wcjlGRngwMHpIV0pTbXVyc255Y1lCcC1zdmtUazNy?oc=5",
-          "publishedAt": "2026-11-23T14:41:17.000Z",
+          "publishedAt": "2026-11-23T14:46:36.000Z",
           "tier": 3,
           "provider": "Google News IN-en",
           "channel": "news",
@@ -278,23 +250,14 @@
           "provider": "Google News US-en",
           "channel": "news",
           "official": false
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRnVaaHhnT2lWeUFoNHJhcmlYaERuaWxLZkIzMkZoMTl0aDFEcFhic2l1YklneXdzTDRxMFVoVDBhajkxOWZXWHVfd1U5Y043SXQxQVB6dW9OSldXYWM0eDRXRHVsQnlXVkZEbTZ5dWRVckZ1ajN6SVBQZHlHdlFjV3I5QUg3YXh6YkVqRTNENXktOXM1bUVhX3FUU2Z0T2J2TUNrclJOb2FxYm5RenJjYWd1YUJBQi03RzRWOV9wQmFnZ2tQdFZJRm0yRVhTOGEtVUthWkpidF9Wa2tZb0V4bnBGRGVIWHlZdDln?oc=5",
-          "publishedAt": "2026-11-23T14:10:23.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
         }
       ],
-      "sourceCount": 15,
+      "sourceCount": 12,
       "intelligence": {
         "materiality": 100,
         "certainty": 80,
-        "momentum": 100,
-        "trendChange": -100,
+        "momentum": 72,
+        "trendChange": 0,
         "sentiment": 0,
         "mediaTone": 0,
         "publicSentiment": {
@@ -307,8 +270,8 @@
         "reputationImpact": 9,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 83,
-          "p24": 99,
+          "p6": 78,
+          "p24": 98,
           "p72": 99,
           "drivers": [
             "rapid media acceleration",
@@ -328,8 +291,8 @@
     {
       "id": "live-l1hhdd",
       "headline": "Vodafone Idea Q2 Results 2026: वोडाफोन आइडिया का घाटा बढ़कर ₹5,975 करोड़ हुआ, कमाई 6.2% बढ़ी",
-      "summary": "Published coverage across 9 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
+      "summary": "Published coverage across 13 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "Coverage is accelerating across independent sources and may become more consequential even if the underlying facts remain unchanged.",
       "bucket": "must",
       "status": "strong",
       "category": "Financial",
@@ -349,8 +312,44 @@
           "official": false
         },
         {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMTdFWlhuakxlZTd5MkQ3SHhWSU9rRmp6eWJkLWhzOGhwZ1hNMURCX1ZBZU82c0RzZmFQQ2tuVzEtVVBNZEhyRzY0elhsWk9vTjRPRjhuYnFwMmp2VThZLVNxV3I4d3RaNzduN0diN20wOGIzdmJ3aVBxZlhFM3dXSVVfVWc1YVNCUE5Jd3o5UmxhSzRtcXU1c2dVaW9wMkJJamRsUlRPckNXbHdIRmVaM1ZGaElLUVJfMHk2NDE1eGdQRC1aMkhEbkx4Q0JqNHR0QVVSOXl6WFoyc0x2STJ3R3BBVDFsMjU00gHuAUFVX3lxTE1fQ1UzTi1JSTU4SnZlX3NlV19Bd3lqTmRWTC1lOFpMQkNQaEJPVEt3c2dibWZnbTZaTzhENDQ3RDJqeFBZUnlTcGMxQ2Z2aFJqMHRMLUppUmZZT1ZxcUNsOEpYMm00bF9WSFhaWkRta2tYemtDbEsxRXZqRnYtVmM0cTJ4VXhueUVIeGtrZmw5OGF3TEN3UnpHM3RTZXAyb1NjaFdfcDQ1LW5JalVMOXhkN1dLT1oxYVBFdEgwZDg0TjdLY1JtQWhaZ2lXTXRZZk41ZlFIRFhvR2VIU183ZzRFUlVkLWQxSl9hTXd3dmc?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "CNBC TV18",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbjVxRnRQN0YzZFlfZVA5RmxraEEwU3hhanVwQ2lyUzdXX3VvaEQxMmZJTmszYkRnS1c1bjhUTG90MEl2amFzVUd0UWMyTThEeHRpdWhkS0EyaU5GcFV6WW5rTE9jTmpOdzRKQkdwRGdIaTJacm81TmU5UDQ3TEtEZTJEaUVnOTBDbUNoUGh3aXhEcGQ4QWY4WTJQTHNRa1FkdEFxZkhRcGtnZEVVRTRtd25LMmE1akZSOFNlZFJYdG5EX1lEQzE5QVZmMkRsUUNBYzA5TXNNaFZtcTlaTTdLYzRJWGzSAeoBQVVfeXFMTVhGemZSUWtNRWtobW5Say1uM1JKeE1IT0NUQkJXSERDM3JJeGNkRUJuck83UlBQTkxERzYyUG5PaGgwcGdwYlkxX0xPWWdsSnZ1aEtmUHF1OHNXQTQ0X18xOEJHbmdKQ2pHQmhIMnRwRTc4Z2NURllOX0M0ajgtUHB6MERLdDJxWms2clFvUFJSWUZCZUFnVFN1bnIxVngtVl8wWF83Ry1faGhleHN2LWc4MjFNdHdVWmFkaWdiWDQ2UG1jV1dDZGNPZVdFdnM1RFNsa3gxYklvTzdldjRNRkFubXljQXFXNFZ3?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
           "name": "BusinessLine",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV3gtMEtnTC1KcjJDNE1fUDJhU0UtYzVITDJGWGdXUlBOOUFEWHhaMF9CU25RcWV2NUFVemxaeFM3Vzc3a1g3cTMzcWl4MHRkMWhnNmlfMzhLMTNEVWk2dWdwOE82amRuSXc1NjU1N2Fic2Y4VFpXeWY0VGlTWHQzVXFDQzhOY1V6Zl9CbE53cEtrODNZd3lzR3U5LVVtdDF1aVd1dXVSeExhRGl6NmRnUWV3b2lXZ2pPLU1JQXBsbzFVdTJIcHYzenZsc1VLdTMxS1NCRExhSEVENWZhbFHSAeQBQVVfeXFMTkFXYXBRN3prTmpvYmtZQ04tVmJnTXJnZjI5c2M3alFKRDE1OW5xU1BLTGFpV1BHMnBjVGh4bUdtc19nYlRpVmlRLU51a3JJTDRUOVRCNzc3ZGxwX0ZIVFQwY3dVNnlhVUM2aUppZU9GVHREV0dwYkpGenpqdHNERW1oN3p0ZjFHY0RlYW9ab05BUlhnNkVVLXEyakxxdm9lVWp3d19yaXRsU2NBRzZILTVQRzNJd2R0RGJfUnZFc1ZTX3lxWkNQYW9GN3MzdldNNE11YURwRUdXYWdmOE5ObEV0eW9o?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVXpVSENzbDRzWUNFS2NtbjhUS3kwOG1kVzE3djhlOUdvRGtkMmFkckNWWG1vRG1hdDY2WHVlQTlwY0ZnRkdnVG5IUHR3VjBtcGhicTRlOVZNc3R3NnFLRGp5VGF5SzR5OExGWGFqZUg1dWU3MEFxQ214WUk1SlYxVF9iM0doSmJVejdkOThjZEl1Zm52ZlJyUUI4TTEwcC0tMTUyMkJKZkg0ZmE3QXBnREZYT3otUkNmQXc2bDhuaGZURVd2VFRkYVdYRGVpaV9QSVc3cE5ISnZfSXRhMzFV0gHkAUFVX3lxTE81blZhUVg5WVNGTGNNS1NnUHUwY05JVGIwakxUR2NWREN5MmZvbDJyaVNUcjFEb0N0dnJka18xYnVjRnZKWkNvUGJnOHJIU1o1VExsWXp4cFpISE5VUWxWMGJrZDdJZmpuRUlQWE85V2N0SGt5UXN3LXhFVnctLTlaeWViWlphX3hXV3UtYWdLRnRHcVlhSmtaV0hqVHN1dEpvenh1Z3EtVWd2Ull5RFgxUHRJbjlEd3VwOWMweVc2Sk5HVU5wNGhyOWx5TEFUTkpLbFcxd0pLWTc4aGtQQVJaSWt1Vw?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcW1YbzVPTzhZRU5UblBkQWd4LVdoYmVFTnljRUVNU0trN1AweU11V0pEZ2RjYk9hWXhzT3lpeTlaSW9FdnJpSm5WbU5JMF81RUhFY3FfVEQ2dzBiWEIxUVVsMko2YXhHdno5TnZHQU9oc0k1WDVzM082VEJadnZkQWVxYVFuQ3lRSDJmSElIaFhlV2JwWkFVSTQ2U0ZLaHc3aGVYbGpLUlnSAa8BQVVfeXFMTmI1QzViVG9iN1hnLVd4ZVNCcWhaYXRzWUp2OE9UOG1YaHlwQ0hMQ0tzRHduS0xfNlJhNWh0bjVIOVlHNzUtY2tHSGVQaHVMOXpoYlBzYTg1N0FobjUzUTd4ZU9oazZHVk9xSWlsSE9BbmVjSUllSWRhVERSSm1ydXI1aXFBRmpuM1ljOVNTdWNzOWQ1b3JpUFRLR0Rud2ZPQVBMd3N1QXA3V0FYSmJBdw?oc=5",
           "publishedAt": "2026-11-12T08:00:00.000Z",
           "tier": 1,
           "provider": "Google News IN-en",
@@ -376,11 +375,11 @@
           "official": false
         },
         {
-          "name": "Univest",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xRDlnU3JsNktINldHVXJpMUhjNk5SVDZ1emxFbTJJOXJRVmc5VWJ2cDhHbzhoaWpBaWwwTWpxRkgyYV9rSjZfaGdqYTRsdzR4MnZGWFVfQ2NJMzlVN3JkRDR6bjA?oc=5",
-          "publishedAt": "2026-11-22T13:04:00.000Z",
+          "name": "ET Now Swadesh",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSlNXeHczTk1HRlJIaGZQSWk5TDNESXNVN0NDblh4M0NvN3FtUndqR3JOamhMQlNIdV8zN1RLN2hhZ0xfbUtXUUpJWmJFM2JDZUZ2TFVIeXpLbjNWV2R3YTZ2b2V0NTVSckNVMWJLRzA3dkNBLVoxU0RrVVRtQ2czZlBfNEdxRTJYQlZrVmJmY0FPaGV0azZNdHZIa1BIb0dmQTZpb084OG1hVnhaZVFPODB4cG9IV01zRWs3NWZYa3E2cnpYUTJ1YjJHMzZqSkU4d2lSb3BLNNIB3AFBVV95cUxQTGxkTUNjam9pcFhweWFlT3FoeWNDb0MyTVBFUzdqVVl0cDFWbjBkTXFZekxRTVc5bkR5UXJEcGpHYlVNdFFBTnhIRFBnVUdYVDAzMlE1WXhuN3ZBNTBmbTJ5SkpfOVNxbEoxQVprcEltS0htVGJjdUhabjQyeW9QVWY3eEZRcmp5TWR6TVNubndRcmdwUml5YW5yeW1weDA3MkZBWF9fTWEzdkwtT01CMDM4aEtMRXpxM1psVXFtX1VHTmwzUGFRQVlZeDhhVEZmUnQyT0FPdWZBa21i?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
           "tier": 3,
-          "provider": "Google News IN-en",
+          "provider": "Google News IN-hi",
           "channel": "news",
           "official": false
         },
@@ -394,8 +393,26 @@
           "official": false
         },
         {
+          "name": "Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmt2RDVSREtLVnFkQXRSX2dCczZHUldjVGk5bWlmZ1A0cWxZTzEzTWRLQ2RrQ3IycE9UQnhwbHgtdW9qVWdpMDhSR0dSVThDTnZCelFkS1JFU0ZVS05PUjBhd29ydFZfNnVJRTFVVm92SjhtQ1loR1dmb25XdTdSUi1yd0l1eWlIVEROZEdrNm9hZUFJVnpTLWpjUGZrVHE2d09SWDZrN2xNSkd4YUYwaA?oc=5",
+          "publishedAt": "2026-11-12T13:19:09.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
           "name": "NiftyTrader",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDlUX3hKQjBZclpFZEJVbWxsZTc0b2RZbWdSakktS0pxc0FBNGxrei1XRzllTUQzaUJkbFZDS3c0Y0lKMy1fbmJOSjR4aEQtN2lwR2lnMTZFMlpVbFhDa3BEVXRxall0XzJLazBaSXNNVXpFWGJXM19HZU8zWTZ3by13?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Rediff MoneyWiz",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcXNoa2MtNzZtdTRPYjJFS2c1RXI3c3FHTFN2OUxhV3ZfZzFRR1BSMWlHR29zUUd5X25tREN5TUtyNWwxamhBVTZ6aFRYRUVxby1lb3J4ci1CY2lkS25YdWZwVHJ2LVR2QmpwOEpMdjdNMl9KWFQ5TmNvODJ0U0VweWFOQ0JEaDJXOFZfSXpXLW1CNW5ZOVFzUU5vMmZsSGF1b05VaUx0T3phRGvSAbABQVVfeXFMTy1YQ2pxMFFMd0JQSnV5bDdsQXBvQ2RPV0hTNUFHd25VVDJ4RFU1aUlRcWI0d1BzUFVMX2xSV29JNEUtMzAyNnI4TjQzZDdENndYX2lpck1tbXBXdkY0UGROc3l3TndwSzBFZFF6MEpGSVQ0VzBTeEdHSHVQNTY5VmRveVJlUDdOcWpCNHVYMkJZUUkza2kzRFY1NlU1OWUwdVhMVi1mOW1QWWN3T3k3ZXg?oc=5",
           "publishedAt": "2026-11-12T08:00:00.000Z",
           "tier": 3,
           "provider": "Google News IN-en",
@@ -421,14 +438,14 @@
           "official": false
         }
       ],
-      "sourceCount": 9,
+      "sourceCount": 13,
       "intelligence": {
         "materiality": 100,
         "certainty": 76,
-        "momentum": 62,
+        "momentum": 86,
         "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
+        "sentiment": -1,
+        "mediaTone": -1,
         "publicSentiment": {
           "score": null,
           "sampleSize": 0,
@@ -436,13 +453,14 @@
           "confidence": "unavailable",
           "coverage": "No open-public conversation samples in this event."
         },
-        "reputationImpact": 9,
+        "reputationImpact": 8,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 73,
-          "p24": 93,
-          "p72": 95,
+          "p6": 80,
+          "p24": 97,
+          "p72": 98,
           "drivers": [
+            "rapid media acceleration",
             "broad independent-source pickup",
             "high strategic or reputation consequence"
           ],
@@ -458,16 +476,16 @@
     {
       "id": "live-176cai",
       "headline": "Meet Ananya Birla, The Billionaire Heiress And Ex-Singer Producing Ranveer Singh's Rs 300-Crore Pralay",
-      "summary": "Published coverage across 3 distinct source domains identifies this development concerning Kumar Mangalam Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "summary": "Published coverage across 4 distinct source domains identifies this development concerning Kumar Mangalam Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
       "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Kumar Mangalam Birla.",
       "bucket": "must",
       "status": "strong",
-      "category": "Corporate",
+      "category": "Brand",
       "entityIds": [
         "kmb",
         "ananya-birla"
       ],
-      "publishedAt": "2026-11-19T08:00:00.000Z",
+      "publishedAt": "2026-11-19T07:20:17.000Z",
       "updatedAt": "2026-11-20T08:00:00.000Z",
       "sources": [
         {
@@ -496,13 +514,22 @@
           "provider": "Google News IN-en",
           "channel": "news",
           "official": false
+        },
+        {
+          "name": "ET Now",
+          "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOYWZoaU1vODZIX244bUFOOVl2NGZIajZxaXNfbGphNWNMUjNzZTNaZnU1ZWpaRm5TTXNFTm45ckZ3NnZZaV9CQldLeU9kRk5rU012WGphbkpOUjVnTDRwNmVFSlQ0ckRPamQ0S2lrTUNKdXBNbjRwbU5MUGtDYXh3ZVkzSkZDcFl1bnBLY3d5UldTYVpmNF93dlB5Nmdpd2wtZGVNX3djNENFVlRpbzlsLUJUWjN2a3U3ZmNndENYY0VobFJ0bW1nbUtPdzRoeVA5dVY5bnZzQUFVSVZKWHZicGpLdHg5dm16aHBQS0E5NVlZd1ByRFJQczcwREpabXlVOE9nYU5Md05TTGJxcjNVdkFjUjhDdkMxSm5IbFBtVjlOS1p6SEQ0aEFJZU90TU9mRzFNOE9WclExdzRoT2d2RTRkS0lqMjBJaDZj0gHQAkFVX3lxTFBUZ2E4ZmYxbXdHVkVpOWFiVTkxZC1FUUFfZDNERm1kc0VPanFYWlhJT2EwS0MycDBMY3JCSllTeVgzdWx6NWU5bGF3S2IwUTBNbzRfbVhhVzVQRXlrNDZSX1NLNUZIb1M0SXFyZEJTc3ljb1AwaEpUMm9zd1VhR25MaGN0TjFobVRab2RBUjZhbFRwZ0FBb25KM3drbnFVM1V6UWt4RG15cVFFRjZQY25VR0ZKMk1HNkl5cTNtSThXRmNtZy1ia0dmeVYzeWNpRXRraXl2VWNycUhhdWpKNnoyVklJZEEtN21OQTRGcU9YYk1WeG9aUzM5bW9zQTRoTGpva3JyZUVpU0xRbm4ybVhjXzFkZllZRXFmeHd3VzdJVXJHQ292R3VvNU5DbENUX0hUQ1dtbENmeVRXSGZ5MDIxbmc5dFhZc3BkMUlJYU10dw?oc=5",
+          "publishedAt": "2026-11-19T07:20:17.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
         }
       ],
-      "sourceCount": 3,
+      "sourceCount": 4,
       "intelligence": {
         "materiality": 100,
-        "certainty": 72,
-        "momentum": 26,
+        "certainty": 74,
+        "momentum": 32,
         "trendChange": 0,
         "sentiment": 0,
         "mediaTone": 0,
@@ -516,76 +543,9 @@
         "reputationImpact": 9,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 62,
-          "p24": 87,
-          "p72": 91,
-          "drivers": [
-            "high strategic or reputation consequence",
-            "promoter or senior-leadership involvement"
-          ],
-          "posture": "ACT NOW"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-1mq54ig",
-      "headline": "'Straight out of James Bond!' Farah Khan stunned by Ananya Birla's ₹425 crore home",
-      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "This could affect Ananya Birla's regulatory, legal or financial position and merits verified senior-level awareness.",
-      "bucket": "must",
-      "status": "strong",
-      "category": "Regulatory",
-      "entityIds": [
-        "ananya-birla"
-      ],
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "updatedAt": "2026-11-18T09:27:24.000Z",
-      "sources": [
-        {
-          "name": "Business Today",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVG5uWV90N0JZZE03RTgxdExOV3FzclNuc05CZ2hpd2NVc1N2RjB6QWVnM185STVzLTZjX2xuZzItQmhrWjhZQlZlQlI3S2hTOTZNNjFYLVcxaTJ5TEpxakdraVdLZEJvX3dXcFZRTzI4M2xoVTFMYmdLU2hiNURLamhaUnA2MTdRX3I1UnZaQVNWZ1hiME5yWnJaaUliMG5XN0d2eGpNMVk1b2pnODJ1Y0RHak1nbldXWW0yYUNGanc1ZVhiazdhSzBsdVZUcElFb1Jnazl30gHbAUFVX3lxTE5ScEZRTnhPbl9iSlBfcGJfenRBLV9DZlM5ak1LRkJSRFJDVkJDWXZtMEdPai1XSV94ZExWdHZ0X0l1cjRNdWtrMkRGc0s1dnJ6b3p3eDVoeDdzYUhKbmtRNVpzNlpreGJFSUREYm5zVGpPVFVCYTBOZEVLTnFWYVdmTGJuS0ZabnlkeVo5UWMxc21NcnJwNktwd1FXMEVtdElBNG56bXJJcVk2aFVZd1YxNWFDU3hTOWNkRWQ3YnBweGJlb0xha0MwNkg5OGVBemtmeUMyQ2theWhkdw?oc=5",
-          "publishedAt": "2026-11-18T09:27:24.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZy02VVZvbEd6bnBlUGpMbktWQ3BUdnNGTllxNEVTLWZubnpLdVlkaE94clYxdHU1X18xS2g2SEcwQkEtRy1wZGczTjg4ellQbXhyLW5iTXRYVHJUZDVvWkJMUTJzODlxNkEyei03bnFYWFlwVmI2eWJFU3o5Vm9OZHlndjl4a0RxSUoxTXZad2dzdjBuNXpxMFNoWUhEY2xwR0ViVG5NMFV2ZWlRYWplcTl0eEFvUzJqbXZVSXRsVWdmRHcxamhGWXl2eTU1dFJSbXfSAdgBQVVfeXFMTVpDU0luakJ2MHQ5VmhNd204MTFNVUFkakE0WXVNUk1hSXFNZVEwMmlMM3BCc2lkTzZhMjhWc2x0Q0xadi1scThNZUFIUVRuV09yd2Y2WnlfZTRSbjdpRzRES2g3YjhnbkJXM0t3dDlDTEtGdFF0RFlySzdPZEJsZy1BTnh5VWtrbTk4LTZta0NUYUhtRnNmSzVlTTV1YnNqaW9RYktHMGRiU251dWRwYnBhQWY2d1JpQVdtV3ZvT1ZIU0tKci0tUEZmek5tc25BZE4tZFdoYTJy?oc=5",
-          "publishedAt": "2026-11-16T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 2,
-      "intelligence": {
-        "materiality": 100,
-        "certainty": 70,
-        "momentum": 20,
-        "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 9,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 58,
-          "p24": 83,
-          "p72": 88,
+          "p6": 65,
+          "p24": 89,
+          "p72": 92,
           "drivers": [
             "high strategic or reputation consequence",
             "promoter or senior-leadership involvement"
@@ -658,6 +618,63 @@
             "high strategic or reputation consequence"
           ],
           "posture": "PREPARE"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-x73iul",
+      "headline": "Grasim Industries Q2 Results: Standalone net profit zooms 187% YoY to Rs 2,306 crore, revenue jumps 33%",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Grasim Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Grasim Industries Limited.",
+      "bucket": "must",
+      "status": "strong",
+      "category": "Financial",
+      "entityIds": [
+        "grasim"
+      ],
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "updatedAt": "2026-11-13T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPUG0wNDdSNWRfaHZvVjBGRkF5NlVUcmJ6U0JoOXNQZjV0bkxLbW8tLW1heVVGNnFBcUVtc2hiMFlYN0ptTTlFY1kxZWhqZWMza1FHRzNjVkp1WFYySF8ycDFHQW9Bejh4OWFEX2pZcmhOWGd5c2lpNFlGWTFZaXJDMFpqLTlkRkNHVk13ZVlaSUU4YlpkdEQxTmZQSjdSZ1F1eXctNThRaTMwV0tiNDNwSFBINXZCaWFVSC0zd1ZrZHh6T08yNURzTkxZWFRCb3ZITUVvaUx2MExQWXNER19sWGZ0RGR3UTh6SVZnVFg4Y0s4eFFvSkR1adIB_gFBVV95cUxPM2FkNFRwSlpBRDNxWm85Q2FZREJNOTJZOFREUTBfdngtMS1vLUZZbHpqcVBuV1FXWDFwTjU0QUJlbG9mQmdpSEYzNWY3MzlHb3RYbEtBZjJrN1ZKZE1PMDg1STBNTXkxblNOcWVEb3RuV3pJWnBJTXZEQ25oSmVTQS1NSzFqRXpTZWJwTGx0UGhLLVRkcEVsMVJKZFE4WmFSd2RBaXBydE9IbmN1NUlLX3phSHljYkliZEE1OFRCVGVEY1pJRnAwZ0RDVml3S1dJbUZfMndqZWJfdWhPeXNKRkpGUjQyVmwxbnMtcWZDRzZSLWljXzFSTFhIb3B6QQ?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 1,
+      "intelligence": {
+        "materiality": 100,
+        "certainty": 68,
+        "momentum": 14,
+        "trendChange": 0,
+        "sentiment": 7,
+        "mediaTone": 7,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 13,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 44,
+          "p24": 63,
+          "p72": 73,
+          "drivers": [
+            "high strategic or reputation consequence"
+          ],
+          "posture": "WATCH"
         }
       },
       "flags": [
@@ -1032,237 +1049,9 @@
       "live": true
     },
     {
-      "id": "live-17nu6a4",
-      "headline": "Multiple lenders' involvement delaying loan; spectrum renewal not to hit services: Vodafone Idea CEO",
-      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "This may alter Vodafone Idea Limited (Vi)'s capital allocation, ownership or strategic growth trajectory.",
-      "bucket": "must",
-      "status": "strong",
-      "category": "Leadership",
-      "entityIds": [
-        "vi"
-      ],
-      "publishedAt": "2026-11-14T08:00:00.000Z",
-      "updatedAt": "2026-11-14T08:00:00.000Z",
-      "sources": [
-        {
-          "name": "ET Telecom",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNak5SYjh0UFE3YkxUN1JxN1FNRl9tWG9KM0hxeVBGN042Yy1oNWlSemRaVVc5SXc0V1FldUpFNFVUMGR1MTA0QzY0LW1wS2JiZVlBcVQ4aDhkbTVrS3hhREQ4aFpKZjRpcTJfREpmdjFHVlBZS2UtSkpRRE0yWjNBa0oyeDRKS2g2S1ZLN0JaY0ZUSGFiODhKRXZ4bm8zTE8tMmdwQ0RPNGlSNDR0bERfVWlndW5ZZ041WWoxc3pYYW1feVRsdUNocWtiMzloN1ZiQlpyNkVGbnZPYmNZSVpGVW10NGJDa2JTell1X1lfVWRqeUVvclc4N2ln0gH_AUFVX3lxTFBmWW1VQTBTTjRkM3c0MlFDWjlERjA4dTQ0ZG1WT2NzOWhjd3F1VjVBZm9VdlJpVWFqWktoWW9oMDQxYm5hVXdieXpmQmhyc1RNNTNpWnlWOTVjU2VfdVY1M3Z2a0pUblJtSnRUWUpnckJaeTZkUnk3ZDBzMU85cGhHUGg3Q1Z6YWgydC1ZdFo2RU1yQnhOMXpsTklIMzVwRzdlMHRfUW9BVHVXeGN5eWlPT3VpUU1fSDlCcXpQb1pTbV9XTldHT1ZXcWRNNGx4RTJiNkIycnY2QVVUeWR4cWdUVjNFQjRoV3p3aGRRcGl0ZzRHNnpUNjlXQktRM0NXUQ?oc=5",
-          "publishedAt": "2026-11-14T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 1,
-      "intelligence": {
-        "materiality": 98,
-        "certainty": 68,
-        "momentum": 14,
-        "trendChange": 0,
-        "sentiment": -8,
-        "mediaTone": -8,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 4,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 43,
-          "p24": 61,
-          "p72": 72,
-          "drivers": [
-            "high strategic or reputation consequence"
-          ],
-          "posture": "WATCH"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-796j01",
-      "headline": "Aditya Birla Capital opens 100th Gold Loan branch, enters Mumbai market",
-      "summary": "Published coverage across 6 distinct source domains identifies this development concerning Aditya Birla Group. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "This may alter Aditya Birla Group's capital allocation, ownership or strategic growth trajectory.",
-      "bucket": "must",
-      "status": "strong",
-      "category": "Regulatory",
-      "entityIds": [
-        "abg",
-        "abcl"
-      ],
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "updatedAt": "2026-11-12T09:51:00.000Z",
-      "sources": [
-        {
-          "name": "BusinessLine",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLXhiUUxJMnNmMGFjMEZCZmc4N2R5WGloNUR5V1MtQnNZenV0SEEzWkdGTzYwaWFVclZsNnd1eXNmY05zYjZOOEg5VDdTekdMUXRidmNFTmlXbGw2dG9pSTRwM2ZfU3ZFOUlOcm5kdWpWdkprRVJJaTQ4Z3JYRVRiU3JkS1FtOEJtdUNDaFpfT2lISUtGOEpJNGVVZDZGSGVPZWd5dXNfYmRRM25LS0lqMEVXQUw4WGRZZndlNmhlclkzcWJMZTRyZ2pHOTl2UzFqbWp2TzI1bnFXam9lYVHSAeQBQVVfeXFMUGEyM0pxS0k3TkhMNlR0Q2NzWDMxUVJQbnpjbml4M2NBR1RucVJOWUZES0xJMklSS09sZ3ZYVDZEeXdqRzUycTFSYVpVZWc2Q19pekRMWC1KX1BybjVzb2lZU2t1WTA4WG5MYllzaW1NNFBYR3JuVkxSbnREZk1scXpQdUtsUWJ3TDRnek1kYm43OVZuMEVHWFFQNG1mcXo1dWM0VTZCN1l0SjBXLXl6SEtsNjA1Q3pNYXdOdzlQMU1Sd2VUX3hCaW53cFM5SXNETGpCa0puZlUtbkhsdnNHNTRybTk3?oc=5",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb0l0ZGFGQzdERzV2Wjg5OU5yTXhicTZMY3VaV05IQmRfWHBNVmVKUjRORmwxaHk3c1FjTkVNTUFNX1R4MU5ZRzk1Vzc5Y0lTUkJBT0RUNnhGeDkxc0xYcUVkZ0ZMcUh6T0l4VW9KQjRrLUhnMWlKempOY3JGM2stYnNqWXpzcFhqSUQtWkpuUWhIVHFCOHpOdmVLcWZiQ3NDTnNGZHFfMm1OUW9Ta2JLNlhDRGh4NlZ0V0RLNElxTnk3c0FndGhyajNROHFfZGZtRkY00gHYAUFVX3lxTE54NkNWQ210ZXRfYk5LcFE4RU16ckswcTJudTFZVlF1YjR4d001Z25Ddm5BOWpoTEFKZ2JmR2hoMEEwMTgzcXQ5WDBKQWVnUTVibXhmY19WNWxiZHo0WlZNb181QTFwMXh0VXEyZmw1SmhRcFByOEtjcDN1Zzd6WHQxQ3psdjFvdE9lZXlSR1piMmhZYldsaFZBVTNqYjRSNGFUU3RKQ2g1NmtZSThkcUhWc0dLNkMwbWdPTE8yQ2hCTG10bWFpWlV5NncydHplcV83djlJMFVERw?oc=5",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMGIwV1pDMi1VcE1tSklFako2RWQyNkZZaDVFUGcydXNnbmZieGdlUVZHaTk0ZmVjdlhtMlVmQnJzT3dVbURia2dNVG40NWNTRW9wY0lzTXpXdndOcVBDMEIwN01IaE9lNEtzNDFCVlZTOS1TbVJObUxFc1EtWmN4SXYtbTlfbnRiam5XU1JKaGpPV0ItOTNHYTd5QTVFSVNIQ3g2c3d6b0JDQ2VNQklWdUNlMTQ2S0ZFNkFENl9HTDRfTzBxZUZBVzduZ2VFRXJ6M1YtaXhJVzM0cHBsMjROc19pUHlndXR5?oc=5",
-          "publishedAt": "2026-11-12T09:51:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Rediff MoneyWiz",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX2ctS1RfcFZ2QjN2RkF2NzJqNS0yaC1Nb3dwbWlURFlaOGZQQkxWT1l0WnpyZmwwUjEyT05ZdmwxN0p3NXRkdGpvU2dGNVQyeTRfS2ptY0sxZ1JwZUdJb2Q0a3d3emJTVTFSN0JYWkl1Z2pXXzVTbXAtcTFyUTZETzdsS19uR2xIXzItb0ZMTkUtZGZCZ1FlMlhESGJ5enlXWUpoLWFaOG9FYWZ3T1VDRXVqQdIBuAFBVV95cUxOVEExb2lkZWtwdXA0UDZJakNzM196VzQyTHl0Q0pEX3liQVlDOHh6UG1sNnZPcF90S3E5Y2dab1I3TE9GdXFBS0VZbHBFVmNZT2c0T1J6RnZOQVA4QW5pMEh1bnREaWlXaXBMeHhYTGsxNkRPenRYd0tVd0VEQjh0R2FGX1VKUG5wdFdFSGdrMHBUQi1MbGlXR2NodzhaS1NiaXBQOV9UNmxVOUpGa3ZlMmdEcUEzZEFO?oc=5",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlJXVFRoNk9NU0E0VDdhQVlSUVZjVVVGTzBqVUFTdmFuZFlrbGhEa0haN1dqc19kSTJZUlNsNl9UX2xEcVJEbGE1Z1dYNE5ZOEdKc0NGT3hIRVMtV3J2dS14ZE1OcTFQeEFYckVsWW5ZLVNfUk41cUhjWnpNdmRhejNSSFZBekRmbXMxWVE4NUJLNDdjcGw3cDFsRHdLVGxoNFhTZFM1VkFld29tY2gwdFh2dw?oc=5",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "TaxGuru",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOczFBOVhLSmM2bkFtR0NMVHM0OEkxbFdKbFFfVm02SHExX3doQVNCeldMSXNhejVMZ29WVDFpSlRlcEl1bXY2Z2xRUzNQR3hvVHdvS2E0cnFTWlFmQk56dXZKUkFsTzlIRXl4ckNXSlo5NnF5aVdiVHh1c2ZmOFpJWUlaam1nakNhVXRUNjBRVjZRb2hSMWU1TkFFaUpyelJUSTgySng4eU0zRDhvMk4ySw?oc=5",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 6,
-      "intelligence": {
-        "materiality": 94,
-        "certainty": 76,
-        "momentum": 44,
-        "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 8,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 63,
-          "p24": 84,
-          "p72": 88,
-          "drivers": [
-            "broad independent-source pickup",
-            "high strategic or reputation consequence"
-          ],
-          "posture": "ACT NOW"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-1rflf78",
-      "headline": "Ananya Birla Cooks Aloo Bhindi And Triangle Parathas For Farah Khan At Her Lavish Mumbai Home",
-      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
-      "bucket": "must",
-      "status": "strong",
-      "category": "Financial",
-      "entityIds": [
-        "ananya-birla"
-      ],
-      "publishedAt": "2026-11-16T08:00:00.000Z",
-      "updatedAt": "2026-11-18T08:00:00.000Z",
-      "sources": [
-        {
-          "name": "NDTV Profit",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLUFBYk14UkVNZWtGZlBWcFBfMmNNSV84ZVBSYXhZV3RfTkxRVnRraVc4QUxQekhkOFBxRE5WRE9mSXJOQktGdzFwRXhzYmF5WXJhTnhiRVB6WEVVdVhaQm1vOHlyMll1N19PWWVfbHkwb1pjeXpkci1jMFZHTE9YaFd5RC1nV3VjUk10TXEyc1B4MzZHREhPbnRJWFhacmdRR2ZoaXZGd1hVOG1RRWtvQmtqLWE2UXNLbEVIb093RkdSeFdBYnJTcmpQeG5Zb3JzZmktTQ?oc=5",
-          "publishedAt": "2026-11-16T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Curly Tales",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQlYwZU5CWDF3Qmc1eS04UUw1TmJBdXBsWEpIVkh2eGhCS2Qxa21TTkxjNVNSTkdfUC1fWU90ajhFZTE4RlktMGp6NkF2ZXQ5MEhYN1NTbmVFU3pQZ0ZqZmU3SEdHU2RacG9iZWRxM09NM3RrbGl1YjhSM1E1akV3V2pWNGE0M3B6S2wxb3dVY3hGQUhJWFZBM04zbVdSQmZ4VU1Dd3dkQnItX3dyUC10WTdaTEhEb3dKd3NvZ3pFWHVHaWRoUWJldk1IbjR5ZjZs0gHWAUFVX3lxTE1KTXZ3bHQxLWtKS2pOQXRVZXVjb25fM3RqeFVLMWdKdGtjSllKUFc4WTZ6UVduTmxNd09odGFpc1pZVjNfMzVZbTBBY0JaMFFKX0tVOS1lSVJvSjBCbk04LVFNejc0bnF4M3VCZGE3VE5ZVTc3V0lTZ28yelkwTTluUll5anFjYWFkN2VtNkwzS2RMSks1dHQzR0tTUTdOU3RwSnBJaFRSRVlPNVYxeC10RmpJX01lam1TV2o2QjdQNU8xUVQ0X2VYWmtMcWQ1SGpXcUdWcGc?oc=5",
-          "publishedAt": "2026-11-18T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 2,
-      "intelligence": {
-        "materiality": 89,
-        "certainty": 70,
-        "momentum": 20,
-        "trendChange": 0,
-        "sentiment": 4,
-        "mediaTone": 4,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 9,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 54,
-          "p24": 77,
-          "p72": 83,
-          "drivers": [
-            "high strategic or reputation consequence",
-            "promoter or senior-leadership involvement"
-          ],
-          "posture": "PREPARE"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
       "id": "live-rw7z6m",
       "headline": "Vodafone Idea Q2 net loss widens to ₹5,975 crore",
-      "summary": "Published coverage across 4 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "summary": "Published coverage across 3 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
       "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
       "bucket": "must",
       "status": "strong",
@@ -1270,22 +1059,13 @@
       "entityIds": [
         "vi"
       ],
-      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "publishedAt": "2026-11-13T08:00:00.000Z",
       "updatedAt": "2026-11-13T08:00:00.000Z",
       "sources": [
         {
           "name": "ET Telecom",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSF9KZVpMZVhqdUtpWGppLWVKS09IR25YWTBkVmRob2ZGcHVsMm1zOU1ESnBzM2d5VHVUNUF3WmNhUWEzMXRKOWhsejJMWDRtY1RPYXBJNy1vd1JZdVBTZVFTZ0xES1FBMnMySlBqTWowWENaLUVnNUhxdWxOSkR6bUdxYl9CcnJNMGJFRVJDLVBBZktOS3R3TTV3aEN5NGZrMXRETXF2QVZ6dG9jQXV0MkMzUnZvQdIBuwFBVV95cUxNMVJSYkZfbENMZGZEeU5XMUszTldja1JLRjB2eW5RazJUWWhGRkxsRDFiRUtVeC0wV2phNndLcXJVN2hDaXRVdXJmcDRHUVFQZEVhenVYamJHOEE4MmRmNEdUdHlZalVrZmo4ZjN0NC1jdTA1ZmtXUC02QnlZMngtNUhfSTRFenFvbmZUVTNpTF9IVlh5bTVrUmZkTldUaFE1U1RZalRaQ1dnQ29OemE1WjU0TW5xRF9FRWtz?oc=5",
           "publishedAt": "2026-11-13T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMTdFWlhuakxlZTd5MkQ3SHhWSU9rRmp6eWJkLWhzOGhwZ1hNMURCX1ZBZU82c0RzZmFQQ2tuVzEtVVBNZEhyRzY0elhsWk9vTjRPRjhuYnFwMmp2VThZLVNxV3I4d3RaNzduN0diN20wOGIzdmJ3aVBxZlhFM3dXSVVfVWc1YVNCUE5Jd3o5UmxhSzRtcXU1c2dVaW9wMkJJamRsUlRPckNXbHdIRmVaM1ZGaElLUVJfMHk2NDE1eGdQRC1aMkhEbkx4Q0JqNHR0QVVSOXl6WFoyc0x2STJ3R3BBVDFsMjU00gHuAUFVX3lxTE1fQ1UzTi1JSTU4SnZlX3NlV19Bd3lqTmRWTC1lOFpMQkNQaEJPVEt3c2dibWZnbTZaTzhENDQ3RDJqeFBZUnlTcGMxQ2Z2aFJqMHRMLUppUmZZT1ZxcUNsOEpYMm00bF9WSFhaWkRta2tYemtDbEsxRXZqRnYtVmM0cTJ4VXhueUVIeGtrZmw5OGF3TEN3UnpHM3RTZXAyb1NjaFdfcDQ1LW5JalVMOXhkN1dLT1oxYVBFdEgwZDg0TjdLY1JtQWhaZ2lXTXRZZk41ZlFIRFhvR2VIU183ZzRFUlVkLWQxSl9hTXd3dmc?oc=5",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
           "tier": 1,
           "provider": "Google News IN-en",
           "channel": "news",
@@ -1301,32 +1081,213 @@
           "official": false
         },
         {
-          "name": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSVoxN1dmWVNTYWp2TUpqYzItMlU4dV9QdUExS3FyckZOZE8zQWU4Ung4RGt4eWNhMWhIMGxnVXpjMmx0T3VFeThoZXJMSXJESWJjZG40YUpoSmlyTlFiT1pUZF9UdzFrLTdja3lfYUxNS2gzUm0tVzdBSzRPYTd4dG03ZWdvUkNKSkhSclF4QWdfMzc4TktN?oc=5",
-          "publishedAt": "2026-11-13T03:31:01.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Dealroom",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmptWDRJeG9fNndQVDJGVUt0RDRkdU5MYVMzZmxVcG9CZExpT1lzRDhhMm1Nc3pRQVlVaG5IdFVqam1reGdWWlJaaWMtbGVTVkxaZVJ3Q1pLZXZ5amE2dk1sem5rd2lzN2NUYVVXMjNCWllWSVVnRlJycE5XM29pazZjcGh5bkhtbENjS2hFcURFWW5VZ2c?oc=5",
-          "publishedAt": "2026-11-12T18:42:22.000Z",
+          "name": "Beebom Gadgets",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZS2ppVnAzekw5OTYxenJ3TFp5YW1EQlNVMnJKUFBtdkpqVDVQNjF5NW9rLWo2U3hYa3JJWXNDeEZOYlV3TnNPQ3l3dWt5cTVEeXd5WHNZamNPeHlCc2dzOWprM1BRT3RWdWJVcXl5MUY?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
           "tier": 3,
           "provider": "Google News IN-en",
           "channel": "news",
           "official": false
         }
       ],
-      "sourceCount": 4,
+      "sourceCount": 3,
       "intelligence": {
-        "materiality": 84,
-        "certainty": 74,
-        "momentum": 32,
+        "materiality": 99,
+        "certainty": 72,
+        "momentum": 26,
         "trendChange": 0,
-        "sentiment": -10,
-        "mediaTone": -10,
+        "sentiment": -3,
+        "mediaTone": -3,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 7,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 54,
+          "p24": 74,
+          "p72": 81,
+          "drivers": [
+            "high strategic or reputation consequence"
+          ],
+          "posture": "PREPARE"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-1fp84ri",
+      "headline": "Hindalco Q2 results: Net profit rises 59% to Rs 7,532 crore, beats estimates",
+      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Hindalco Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Hindalco Industries Limited.",
+      "bucket": "must",
+      "status": "strong",
+      "category": "Financial",
+      "entityIds": [
+        "hindalco"
+      ],
+      "publishedAt": "2026-11-06T08:00:00.000Z",
+      "updatedAt": "2026-11-06T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMmZNZ2ltZy1sMWlDOWdub3VBYWh6ZjZTc29lX1YxX1J6MkVLaWpnRW9uc0ZCd2pIMVBaRzhXRldFRk55SWQxd2VuTjVvM2FNcG1obU1BN1lrQlk5MWFjeWl3c3ZISUwxczA3TnRLa3hPOGwtY0s2dWhSZ2FXWlVSVVFYWkkybWRfNXh1bXVpaWpsOHlza2FGN29GRGNKWGFJNnROajNBOHlhR2ZGUGh4dXpSYjA2R0pTNVJXajdKS0VDZnVzZjIzcTNjX1VHaE5nRkFBZmV30gHbAUFVX3lxTE4xMjRtNXBxMmxPNktSR1hnbF8wYW9EUWRESENNZ1poSy1oWHZ3TWlHeVNKd09aQWlLcFVYZktIQ1NuWFNETHBfOFhyN1JSMFBwZXUxYXBaX0sxTDRIcmVMRjVoYlFYQ1pSVFhtd2dVZTl1aDYtb1JWUHRvR1FnNXhGVEtITk43WlBvQkh3NmdMMlpwUWx4NHBKZ2MzYjh1ZmVvVUliOE5YTWhTSDF0ZU12QzdTRjZWMjR5X1daSmUzNFk4RlNvaDJZeEJ5dE5zVmhpRXUySWE1eWoyZw?oc=5",
+          "publishedAt": "2026-11-06T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnBIYzZrN1pteTZ6bXQ1ZHE4VXdRQkV0M0hqaFFwQlFpZTJVX3pLTTNZMDlaOERyZ3lTVHpTVFFhRDNzeGNWcG4yMi1naS1MOFZuM2JxSUlqVDhnSlFtWVNsSHphRjdzVlZMTmNDYnZqVXctZG9LVXRsTG1JampJQzFKcEUxQQ?oc=5",
+          "publishedAt": "2026-11-06T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 2,
+      "intelligence": {
+        "materiality": 95,
+        "certainty": 70,
+        "momentum": 20,
+        "trendChange": 0,
+        "sentiment": 21,
+        "mediaTone": 21,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 20,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 47,
+          "p24": 65,
+          "p72": 75,
+          "drivers": [
+            "high strategic or reputation consequence"
+          ],
+          "posture": "WATCH"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-1bbhohw",
+      "headline": "‘Straight out of James Bond film’: Ananya Birla gives Farah Khan a tour of her luxurious Mumbai home",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "This could affect Ananya Birla's regulatory, legal or financial position and merits verified senior-level awareness.",
+      "bucket": "must",
+      "status": "strong",
+      "category": "Regulatory",
+      "entityIds": [
+        "ananya-birla"
+      ],
+      "publishedAt": "2026-11-16T08:00:00.000Z",
+      "updatedAt": "2026-11-16T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZy02VVZvbEd6bnBlUGpMbktWQ3BUdnNGTllxNEVTLWZubnpLdVlkaE94clYxdHU1X18xS2g2SEcwQkEtRy1wZGczTjg4ellQbXhyLW5iTXRYVHJUZDVvWkJMUTJzODlxNkEyei03bnFYWFlwVmI2eWJFU3o5Vm9OZHlndjl4a0RxSUoxTXZad2dzdjBuNXpxMFNoWUhEY2xwR0ViVG5NMFV2ZWlRYWplcTl0eEFvUzJqbXZVSXRsVWdmRHcxamhGWXl2eTU1dFJSbXfSAdgBQVVfeXFMTVpDU0luakJ2MHQ5VmhNd204MTFNVUFkakE0WXVNUk1hSXFNZVEwMmlMM3BCc2lkTzZhMjhWc2x0Q0xadi1scThNZUFIUVRuV09yd2Y2WnlfZTRSbjdpRzRES2g3YjhnbkJXM0t3dDlDTEtGdFF0RFlySzdPZEJsZy1BTnh5VWtrbTk4LTZta0NUYUhtRnNmSzVlTTV1YnNqaW9RYktHMGRiU251dWRwYnBhQWY2d1JpQVdtV3ZvT1ZIU0tKci0tUEZmek5tc25BZE4tZFdoYTJy?oc=5",
+          "publishedAt": "2026-11-16T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 1,
+      "intelligence": {
+        "materiality": 90,
+        "certainty": 68,
+        "momentum": 14,
+        "trendChange": 0,
+        "sentiment": 0,
+        "mediaTone": 0,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 7,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 51,
+          "p24": 73,
+          "p72": 81,
+          "drivers": [
+            "high strategic or reputation consequence",
+            "promoter or senior-leadership involvement"
+          ],
+          "posture": "PREPARE"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-icawsy",
+      "headline": "TRAI Imposes ₹89.16 Lakh Business Disincentive on Vodafone Idea Over Alleged Regulatory Non-Compliance",
+      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "This could affect Vodafone Idea Limited (Vi)'s regulatory, legal or financial position and merits verified senior-level awareness.",
+      "bucket": "must",
+      "status": "developing",
+      "category": "Regulatory",
+      "entityIds": [
+        "vi"
+      ],
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "updatedAt": "2026-11-02T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "The420",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM2ZWamJhMVdyY3lyVFBITmc2eHdOZnVORnhIbUptOF95TEZsMWlKd2M0cnJJWFh0bTJtbmRYYzBzclBUX3dPZWI3a1pMUUxvYm1nd09ZNTZVenh6bkdYUjNvb3NLeHZsMjM0Z2VlUFhFcTh1bzBNWWdDRFBxcjl3eVVmdUoyblpFVjllMXY5RWpiaWRDX094SWhicm9GTjRIWmY5cDcwcXhHMlRycFZwRHZtbk9WNXdaZFduSEUyN2syY3FzWUF6OQ?oc=5",
+          "publishedAt": "2026-11-02T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObGdzYzNhTDkxWU4tTExyOUZ2anBCYVRvYUFrc3hLdi1FTVFWaVNFdlQ5TWc4Rkpidk9HOW9tNFIybE5iQkduVFhLaDVEWElLYU1mZDVxYWdsXzc3NlZ0dGUydk9rbVBuS0hUQTU5cFRqU19yZ0JwWXRLRXR1OERMVFZYbVV0cTN2OXNUci1ZN1h4bWxFTFNQZnZ6dmdjTmRPU0oxcmhtN2t1Rl9NeU5Uc1hrRWtjM0hQSlJj?oc=5",
+          "publishedAt": "2026-11-02T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 2,
+      "intelligence": {
+        "materiality": 90,
+        "certainty": 44,
+        "momentum": 20,
+        "trendChange": 0,
+        "sentiment": -12,
+        "mediaTone": -12,
         "publicSentiment": {
           "score": null,
           "sampleSize": 0,
@@ -1337,13 +1298,89 @@
         "reputationImpact": 1,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 51,
-          "p24": 68,
-          "p72": 77,
+          "p6": 39,
+          "p24": 54,
+          "p72": 67,
+          "drivers": [
+            "high strategic or reputation consequence",
+            "uncertainty may drive further coverage"
+          ],
+          "posture": "WATCH"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-wyeo5y",
+      "headline": "India's Vodafone Idea narrows quarterly loss on bigger per-user revenue",
+      "summary": "Published coverage across 3 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
+      "bucket": "must",
+      "status": "strong",
+      "category": "Financial",
+      "entityIds": [
+        "vi"
+      ],
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "updatedAt": "2026-11-12T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3ZpMGg1ZFRicnQ0SnVVUjhHejBQMzRTVHl4ZF9vY09EUTY1d1ZsYWNDbXJFTnNTMTJsbkkySnRqSC1pRkhwS2FYTVJVS3I1UWNnLU5TcXBqOVVjb01xQ0RiRGVNYUFwUnJVSzFDSEdfekhJVzRjRm1KMkEtbUhpRU9KeWgtdm52LUVMZDZmcmcyQ18ySDFlSTZ3YnhwNkU4QmJNUTU0NVo0NWlMZjRjbGlLQ3RDUQ?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLVFoWVl1Q19KMkVZb0t5bVVFOVhHYjVWa0FpeHUyYjBTWGY0eUN1ZF9uRGJTMFd3R3hYS3NsTEM5dmxFWkNpUWNfem1QdUg3bE5UM2EwOUxBQmpsZ1JfTWQ3a3FFcWpvZy1ISHdDZ0RnSlhzOFhSWHVHbTJzN3prRDRzdmRvTHZud2tFNURFbDVJaWlxeXFMak1iWF84WGRJa1VSRnRCX3QtNUFCYlo5N3E1SDlTZDZBOEdlUld0SkszME9zcXZuSnlLX3hWazIwNTVCQ1FiLU8?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRWg1R3FScEl2MkZvZWJJZVpuQy0xOGtFV2piYXBES2VRN1kzaWNzcGl2bWkxakR1QUx1Wk1rZkNlZ3UzMmVFaGdCTTk4WWlyZlNxeWFjQUt2VlVVUjlNQk0xS3BFLTZsb0k3dktUQ0VEbmVQVE9YUXA2SFhvVnFBRDlIN2hhaDBJUU82UkhPU1pUSVR5WVpn?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 3,
+      "intelligence": {
+        "materiality": 85,
+        "certainty": 72,
+        "momentum": 26,
+        "trendChange": 0,
+        "sentiment": -6,
+        "mediaTone": -6,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 3,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 46,
+          "p24": 63,
+          "p72": 73,
           "drivers": [
             "high strategic or reputation consequence"
           ],
-          "posture": "PREPARE"
+          "posture": "WATCH"
         }
       },
       "flags": [
@@ -1422,7 +1459,7 @@
         "ananya-birla"
       ],
       "publishedAt": "2026-11-18T08:00:00.000Z",
-      "updatedAt": "2026-11-21T12:47:31.000Z",
+      "updatedAt": "2026-11-21T08:23:00.000Z",
       "sources": [
         {
           "name": "India Today",
@@ -1452,20 +1489,20 @@
           "official": false
         },
         {
-          "name": "EasternEye",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWFZicDl2Ti0yZ0trXzBmTTVUMnFqbnYxVnhHeGt2YVRTX2FtZk44LXFpMjNQdWJiUHZDSXREaGFjUnA1MzhGdjlJR0liMF9veURsb2JndHVNYVpVSjBwLWdaVGYxWFZwSzhSclhXZVZiMFJISllpdHJ0dnhGWDJtRWRMSU5ETGxUaExGNDQzcUpEMXFTNTNGeHZiYXhRakl4eWVwZXRuanVVMlZ2UEh0SmYwX3BFbEZheEpwNHlNTm5oQ211OE4wQTRMOG9mZw?oc=5",
-          "publishedAt": "2026-11-21T12:47:31.000Z",
+          "name": "cinematalk.in",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqZGVjOFdKbnN3bUNLZzFnSklRV1EyOTJ5a0VZSG9NVllTN3RLU0JVODVaQ01vdXR4ZDU0UnVPNXRRVEJlMTNDWnY4bDlBSzgxLVRtaS1LMHVOeTJjZkh3SDlTZ2NKVHhXTXpjRG5MdThfdzlqYkVOWGtB?oc=5",
+          "publishedAt": "2026-11-21T08:23:00.000Z",
           "tier": 3,
-          "provider": "Google News IN-en",
+          "provider": "Google News IN-hi",
           "channel": "news",
           "official": false
         },
         {
-          "name": "Outlook India",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVHd5aGREMDBXU05DQjU2bHRqWHI1MGtGcC10ZUwxNk5USHg0cU8zN3lXRTlxSG5OOU9rRS00ckc2OFBpRnVXaVFQMUk5YTFFU3BSRHJlVVJWVmljZDB5czd6ZlhOVTlxVk9CdklySVRxTFktS0t5WlFteDZiYVI2QWxaRDhveGEzSHA5VTlPcDlZdzRmalpCQWFzOG02dVBjNEFQMHo2QnItbEhvVUd4MHJkOUQ3ZHRyRmd2ZnRhcG13VGZlLXZFSHRPVzFYQ3NTcF90d9IB4gFBVV95cUxPRHpXcEY5a2NPSFJFd2Z0OTNiQmtzcjFfb25mY1Fuam1QTTBXcEpIOEdMMUU2OVFuM2lFem5TR2JqQWJyWEdxSzB5eU1uNXJuUmY2MllDdHF3Z196Q3o2LUNVWERuUjdncmJGaEU5WjQ0VlZCUXFUaENNQU0wN1YxQ3RlTms5VzY1c0MwRzJmY0tfdDR0NVdnc201WXB4Zl9EYm9OSV9IUjgyWnVLdkM2R1hEOHB3VkNTdkI4bDBKdUVSb0MtcDRFYTdtYVZ1TjR0b3puR0ZVTlY5UkN6ZkdwUDNn?oc=5",
-          "publishedAt": "2026-11-19T03:13:46.000Z",
+          "name": "Times Now Navbharat",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT1FIQWpHOE92ejZHSlh1LVNEWFdsLVpPTFBSQXhkN3FFcWVBU2JOM0NQcnY2eklmM0RHbE1wa2loWWo0LTA3NW5UVl9od3lweHhrQzdTdjd5dHBUeGVjV0RNRm01N1JRXzZYTGYtcUxlVThOeXJ0ZlltSlk2bXN1QUhEWXppTGdEbEhBeHZDV1dfVFdUc3VQRVZJMWk0djd3UDBtemdBWDA3azhEZ3dQai1EWlNELXVBOU9CWDhVRGctZ1Z0SXdDeUl1dWhETWh5U29aWEh30gHbAUFVX3lxTE5OblJ6THlUdkg1N2pscm1oMG5DUUh3RS1QaGdscU05VmVQZXVaWDFaYWI5V1FkYlA1bFhUXy1UU2ZHeEJFQmQ1TlI1UjZIcVkwczV4Y3JUX2p4eVhzb1IyOVpmTTU3WGRmdXpVTHZGY05yZEZSOG1uekszcTNvLXJGWEp3SnVEMTdNVWFIQjVrM294Z3BraEtqeG42LTdqS2Q0Y0FTSmlxaFNXR1RfVWhmME1Jckt1X1o5OHBUdVlwbFJhS2hlR281WU1GUGZmbElUdFZERTJfY1dSaw?oc=5",
+          "publishedAt": "2026-11-19T04:05:12.000Z",
           "tier": 3,
-          "provider": "Google News IN-en",
+          "provider": "Google News IN-hi",
           "channel": "news",
           "official": false
         },
@@ -1631,46 +1668,57 @@
       "live": true
     },
     {
-      "id": "live-1oy29wv",
-      "headline": "Inside Ananya Birla's Mansion, Bought For Rs 425 Crore, With MF Husain Artwork, Ganpati Idol, Marble Staircase",
-      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
+      "id": "live-1ga9una",
+      "headline": "Aditya Birla Lifestyle Brands Q2 profit more than doubles to ₹53 crore",
+      "summary": "Published coverage across 3 distinct source domains identifies this development concerning Aditya Birla Group. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Aditya Birla Group.",
       "bucket": "must",
       "status": "strong",
-      "category": "Corporate",
+      "category": "Financial",
       "entityIds": [
-        "ananya-birla"
+        "abg",
+        "abfrl",
+        "ablbl"
       ],
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "updatedAt": "2026-11-19T11:45:14.000Z",
+      "publishedAt": "2026-10-31T07:00:00.000Z",
+      "updatedAt": "2026-11-06T11:52:31.000Z",
       "sources": [
         {
-          "name": "NDTV",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRUpiTkpCaUJaelFiSnpxUnJOVFBQQnNPeGJTZlNHZGhjOTVpd0I2amNUYkN6NXQwbzMyYWplX0stQlR5T2dvMFRhcHZtRnRCRVNySmFmOFhhVTI4MTdOX29DWVVmZ3lYa2k3X0lYT1pvY1poM0hvNUJTbmJoV2tLVlhBM2Jpal9OLTl0RklkcWlHT0F2WlNtRDhRR2laSmMwcVJMMkpXMjBCckJXWjdqTHVqTkptQ2NBUjkyclV5c2FPVmR0eS1GWTdmdFpPVUNrTG1ZNTdselZFNU5BSHfSAeYBQVVfeXFMTWI1cVBiZk1zdlV6YUpXY25FUE5oaXBSY3czZkFkRERla3JqOWYybUNYUWN4U29YTEs5S1V2cDBiQVR4UnBfVUtOajVtRUtfR2ZHV0c3U0lydWNWNXFfRXBzX1pKa1pGQW9wUllOZmxzQ2NSYU9PcEllQ0xJX2c4eHV2Y2o3UTZWNVBJalljNHJLMDBxTXV6NFJsVmlxM3JxTUhYSlRPd1IyaTJ3S3ItV2R2MmpqN2kyWTV3anMxM2hnUUlPTkE1S0Z4UlB6QnVlYnh3YlFCSHJHZGJrX1Z5WXJxcDBRanc?oc=5",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2VFUGNwNkpyYTdzYU56TUVmeVltSlpMeDZqODBDTVpmZnJrTHU3TGhnWGVEZy0xUUdiSzRyS050OXNEQTNtZy04dm5pVHUzQ29zNDl6SkZwTUZxSzM4YmtDNmVBMmtQanlBVVZhV184Y01BRDJBUnFQSlliaXBiMmFJU2NDUmVsLWhkU3R4OEhPT2hQLWFaQi1iUjFNYTAxVlhUNDJucFFyX19qcDBNcGRJOFpWZThkS0xLYmR2cGNnWEZ1Y1B6ekxFc3kwNTBZaWdIQzRzcVdnMHJsdTVoN1NxLS1oVDQ50gHuAUFVX3lxTE9Ic012SWdMR2s2M3dWalZXVHRYcTcyOWZINDM2S2RNR3pSWW1DS3hLSUZjbTFLaFFDSWtvdU50UGN3X2VENkRHRk5qeWptekoyUi1vYVRIU19TanZ6dHlIOHVIVkM0UmhtWHBlMzlXZUIzNzNmOVk1dmlLU1A2Sng3dUpmdkJBN0MyUk1rS21CZXpTNG4zZ1RLeGhNZFR4VTU2R2NNdk1VMU9WTHRqQS11X3BmZ2dna25zVFYwZHJuQWZ2M3Jzd3d2OGRUSGEzUjBQMlJxMmp1S2VGVnJVMFhUSlM3VjFPb3BTZnJIc0E?oc=5",
+          "publishedAt": "2026-10-31T07:00:00.000Z",
           "tier": 1,
           "provider": "Google News IN-en",
           "channel": "news",
           "official": false
         },
         {
-          "name": "News18",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOU3VtYlBxOEZnWWJLM3BVMVVMTXk1UXBPc1NHZDR2ZmxzM0dyOVhCYkJIaWpyOVpDdWJRWl9sa3Q1VUVmNmVtUkVkYlV0NnBBVlFpVk42MDJ5QTB5S0wydDBrR241QzZDYVhYWmFiWW9WTC1fa2xZbWU3NzZsTkJnaTNUUl9pM05KMHhoTG81dXRUUko1V2t4VmNVTWwxcXFCSS04Yks2ZkJTSFpvU045Snl4VGVka2NCZE41Rk4tSzhzcVdIb25CUVNOU1BTbjJNT2l3T0t3UUdMVHZSc0RQZmRxLUliNFh6QzBTbFZWVHRGWXZtNnBUVTRB0gH_AUFVX3lxTE5lSXpzVzZoc2h0S1ppZkRpUnV6VHRUMkluRndGZ3BqQmRZSkpsTkE1b2g2Q2RNUzZ3UWJ0WWxLYkJ3ejgwYUtPbjQydnM5ZVNJT0hDcy1LSWhIbHA1Wkg0elA2Umk5N3JxTWVlZDZCRnBXakotdG1XM09TUWNDTVZMMnk4MjRtWG9STDgzekQ5UkVnazF4TV9uNkJoejRlMnA3LV8xcGlCR01jQnNubjE0Z0lPcWtGcTRXalEyRkoxNjVqLVNDR3lxbVpsYmEwSjBaNWhQM0k0SHA1NjNOSzBfRTRiaUQyZU5aTUREMjVrME9LVGY3V1J4QllwaERRaw?oc=5",
-          "publishedAt": "2026-11-19T11:45:14.000Z",
+          "name": "Multibagg AI",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdm55anRpeXROeWEzU0xKZG1LZjl2SGZDNnBzdmQtTmFaRElPNDNFVV9vYXBPMXpydHMzTld0V0xPNHpBRFBEUFdTNUdTMnZCbUtvZlVhcFQwSENSNUdtZ0p0V2pLdEVOTE1ic294ZjZQOXYwWUphZG1lUDl5SnR2TFB6OGRSRkp3cmpGZjRieklZVHJ3UHpEOFZvUW80UnlUZmFQUEd3?oc=5",
+          "publishedAt": "2026-11-06T11:52:31.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Daily Excelsior",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRDdkTVE3S0lqSmRPTDhhTGZqeVBFakdDc0plaF9jcXp1LTNqRjBCSWJiNE45Mjh6Mm9pWFR4Y0xtTjJIOHZHeFJIdkxWd2dwUENVQjlmdUk4NVU5WWlQNFM5OTZEbGxEUVZJMWoxdGZXRl9hU1Q0OVFnSW9ZTmZob210anpMTXZzMDJqR3VjTGZtbE9YQ1F6WGxPMm1xWUx6T054Sjhn0gGqAUFVX3lxTE9XVU9sekJsQkZVZDNYYllNbEVFVFVFXzBmdmxCZG5zdDdUa3NfcWhBVmg3eFpMMzdqb3dUNUwtYmZCQVJCaFJfV3Btd01XZTJlUUphUi1IaXl4TXo3Qm4zc0dMR2o1Qm5lY2g3dk9uNXRUckJWU2tucTFRZ01iZzMzc1hkZnZDRm4yYmRlV2Uxa3NwbFNTV091aERJaDVYZ0x1Q0dRU1dVVlpR?oc=5",
+          "publishedAt": "2026-10-31T07:00:00.000Z",
           "tier": 3,
           "provider": "Google News IN-en",
           "channel": "news",
           "official": false
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "intelligence": {
         "materiality": 81,
-        "certainty": 70,
-        "momentum": 20,
+        "certainty": 72,
+        "momentum": 26,
         "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
+        "sentiment": 7,
+        "mediaTone": 7,
         "publicSentiment": {
           "score": null,
           "sampleSize": 0,
@@ -1678,84 +1726,16 @@
           "confidence": "unavailable",
           "coverage": "No open-public conversation samples in this event."
         },
-        "reputationImpact": 6,
+        "reputationImpact": 9,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 51,
-          "p24": 72,
-          "p72": 80,
+          "p6": 44,
+          "p24": 60,
+          "p72": 71,
           "drivers": [
-            "high strategic or reputation consequence",
-            "promoter or senior-leadership involvement"
+            "high strategic or reputation consequence"
           ],
-          "posture": "PREPARE"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-11xoz7o",
-      "headline": "Ananya Birla gets a ₹50,000 ‘Made in India’ luxury watch from Farah Khan: All about the Jaipur Watch Company piece",
-      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
-      "bucket": "must",
-      "status": "strong",
-      "category": "Technology",
-      "entityIds": [
-        "ananya-birla"
-      ],
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "updatedAt": "2026-11-18T08:00:00.000Z",
-      "sources": [
-        {
-          "name": "Livemint",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZjhUWDlRS2RxU0NJdEZoRWN2TS12UW5pdHhhbk9uTkNsdE9JNzlMY2N4cnlqNDBmc3UybURMME9sS1l6Y1otYnZGTGpLVHNkTlhUSXZtUUZqci0yMXlxUzhVZ3ZuLXdnMGdmMHQ0bjlkaEZVZkIzSG1oUTBLclgyVlpIQlhMX2NzQjlkODAwakhDTlYxc0l6aGRveHM2bkt2bGhQbXVpMGVQLWtjcWx0NnNHMzA0eXJVOXRqc0lQOHllQVYwcHJmdHBBMnRrVmk5M0s2VmJSRE5ybThYVWwtOUlMMmRZM2RmSVcwNmtqRUhuTFRMZTVERDk3SdIBgAJBVV95cUxQcVluZG1pQTRleDUyeGlSY2VFekotMnNvUl9sM25ybk12OHhXZUFoM2Z1TldSajJfOGllVTlLVXk2Ym5kQURIekZDd0RUay1TV1IwcGdIZWNxSF9XWHBha09jVnJpd0Iwano1R0hPMTFHRkFDRkRNT2NjQmNaTnJzSWExaExvNTVQb2x4WjV0TTVDT1kxV2NFVXRod3pHYjlZcnhnd2ZQMUpFdjRSUWhocW9CWnBubTFZY0dtZ1o0VjdMT2RrUE41NmF3MFlZUnZTc3pTZU1aNGs2MWhMMXVKTVVRcUliZTJzT3dGMVpXbXFvTXBQUTBELVJtR3M1Yzlx?oc=5",
-          "publishedAt": "2026-11-18T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "NDTV",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFNMeDg5Nzloc2ZDcUtscDAwVnFhVzg5YlZVNHZ6bnR0YU1QT0k2ZUh4QjQ4MUFFNl9tbEVjUFlUQUVKdlNHOWxtV0RWVVpLX2x4RS1kRXNxSE5GeUZJbVBTaC1NN0FWVzQyUWw0Y2k3WjVZUTVVNUt6QnZablBQUmFRTUlyQUNEcTk5R1d5T1lTTlUwdTFEblpxVlhuUndLNUQ2QndHS1FRcEVTeGh0U1R3UGRsVWhkREwxMk95dWdUX3EtX1lFdFVOLTVtQlXSAdcBQVVfeXFMT0E2RTNIdDUzM1NMQWJWX3lpU0l5Y1dhRFhkUmpFLU9JNU1PZzREODc0N081R3o2Y04yQXR1clFQRG5mZVItNWlwNWJaSnN2VVVCME0zUmdKRmlEUGtCMm03UUUxa1Y2QnBsTmZFSUhsemhfZjFFaFY5UHdjZjZGUVUyLTE2cVBIS3FKUXg3X2VzWWpPUHdqemMyR1FsMmh0dDh4TmZJaHZqYlVQc2g3RlYzYUpoQVpiNzdEUUxBaExpQmlQdUZCdHBvODRVMHkzUUF1blNmQUE?oc=5",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 2,
-      "intelligence": {
-        "materiality": 81,
-        "certainty": 70,
-        "momentum": 20,
-        "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 6,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 51,
-          "p24": 72,
-          "p72": 80,
-          "drivers": [
-            "high strategic or reputation consequence",
-            "promoter or senior-leadership involvement"
-          ],
-          "posture": "PREPARE"
+          "posture": "WATCH"
         }
       },
       "flags": [
@@ -1823,91 +1803,6 @@
       "live": true
     },
     {
-      "id": "live-1hx6994",
-      "headline": "'You've Called All You Exes: Ananya Birla To Ananya Panday After She Dialled Aditya Roy Kapur, Kartik Aaryan And Ishaan Khatter On Koffee With Karan 9",
-      "summary": "Published coverage across 4 distinct source domains identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
-      "bucket": "must",
-      "status": "strong",
-      "category": "Corporate",
-      "entityIds": [
-        "ananya-birla"
-      ],
-      "publishedAt": "2026-11-14T08:00:00.000Z",
-      "updatedAt": "2026-11-15T08:00:00.000Z",
-      "sources": [
-        {
-          "name": "NDTV",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVlSVzF0SzZ5VjhJQUxEMkZBVmphSWJ2T1Q0TzlOLUxtdHBDNGU0Qm80YmdZTXE0aVVENXFaS1diWVdiUUJnV2E2ck5lUE1PbzVVVXctcS1xaUVNNHZzN0x6NUQ1VFl1UnM4V2s5ZnVVZ29JeElPd2phU3JNUzJZVWM1cWtLLVhpbm1DUkVXTVlMTlhydkhBZl9hV1hYeXBZc1NvSnhEM29vT0laVmlOUWZYVUdmbDlreUl5WTFpeWhtRDTSAcsBQVVfeXFMTk53OV9NemtMdi1EODRBVE9kOU9jV0VwWjM2TkRiclUtNXowblQ1cFJ2X3NmaDNzS3JWMW1RTS1ISUd1cDhEMzNqOC14T05meGRZTXZya04walAwRldQdlJaOGc5bzhqLXlucGJpcHJBOFNSY1d3RS0wOWw2ZkhOUHhiZUtZV1hTZmdIMTdIX0h6NG5JeFB2TTFmOGFINXVGcE9JX0VFMDVXS1oxSjRhTzREZzlSOFhTOFE0OTZHeXNiR1NlN2lZWGNKcGs?oc=5",
-          "publishedAt": "2026-11-15T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "ANI News",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOanVKRXVfaTQyLVpnektZMG5EWV9nSnFBWHI4ckNaamRidHZqTFZsTEZaR2RQdC1ZT2lsWTFzME1pSW9laWRLc1VxU1lWcXAySkYtRk5rOUl2NHJvZkswbFRRdkNNLW9CYm1BNXJ1THZpMHZaQjNmQmJZSm1TamFhbks5aFFnTzEzS04tWV9TWS1lNWIzbWtkNTRoUWs3YzBzVmhQUzktb0VNZjZvREo2T1Y4b1k0R3JLRnJNUmtqNXlybWJOMFFFX1dpblFpaGxIc1B4RVVBQ1RPSVlpX2Y1cm5yTzY4NExuSG1ldFAzSVhDNFF6dHJxRVJYdDJfUHZa?oc=5",
-          "publishedAt": "2026-11-14T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Hindustan Times",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNQVYzVGt5YWw4dW9jQlNoOU9JenZLOHVpR2xpcGhSNnhoRzVBME5RWWl4YTdHVnNLc2hFc2xxNk1zYlhGanE0bkF0alR3cnQyYWs4ZFhjM1V6c1c2b1I5TTdfaTFQNGZNMG52UnBNVC12MXY5bXFqY1VCd0RQSjVKeHR1R2E0XzRKYUtrLTNBMnFjOGxXTDJjeXpqSVlkOXhOamxydFJTcEdYVGZlNDlmT2gya1owYTd3dG5iUHZrZFBUZ1BQcmdlZTlIVWtJc1ZzQ3pyWjNSdkdvUlZXUFpzWHBYbzNXR3ZpVDdCSUoxYjBxWVB4LUFmYkJLejFLQ0lIUkxPZFhzcWpsQm9kdXfSAZMCQVVfeXFMUDRoS1ZTcjB0TGdDcHlOeTRwdW1MMDJJWTRxR28yZ2lKLWlTM01rWmNDa0NGUlN4N19xMUl0SUNjdFlITVJCbmFLcE9ZWjNuaGlUM2lrMkZOTEtLWTVzeE9ucEo4ZnEzVEd5TEtYWnpleThmVkpGODFmYTRKRG1VejlZYno3b1cwZElsWkdQTUcyOTdlTWlldS1xN3RzMVFZakFGMTVhLVRFSWllTVlkZDM0a3l0VjJoODNRci1FWEJLczFzZFkydXhjelZnWG0zdml3VERPQUo5dEZKdGMteVhWQUNwOW5Wc19fWUFaLXJlOWdpbWd2ZTJaZ3NxN2RCQlBJU01wWnJtdm9KckliRW5INFE?oc=5",
-          "publishedAt": "2026-11-14T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Pragativadi",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTWpSbXR0R0NIM3pDRGxqc1Z5bnJCUDdmbkJpdTNEeElFXzBWVjAtZ3NQR0J0LUxKZS1KVGZVMThFX2V3UUdhdGxFakNmUjJNZ0VHTnZTbWhuellWb1hUU0FBc0JXbFdlRTRZUnRrZm80SmVXQjhzTVlXWDVOZnJTaU4ybjRVdjZoYU9sSl83T1ZoM0lmWlJiX1pETWRyOGltUGxaTTRabmhlNW5qR01FUVpxaEVFQnF2QXFhNS1kTDlieHZiUEJPWXd2dEFoNmxSdE1YeURZN0c?oc=5",
-          "publishedAt": "2026-11-14T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 4,
-      "intelligence": {
-        "materiality": 78,
-        "certainty": 74,
-        "momentum": 32,
-        "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 5,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 59,
-          "p24": 80,
-          "p72": 86,
-          "drivers": [
-            "high strategic or reputation consequence",
-            "promoter or senior-leadership involvement"
-          ],
-          "posture": "PREPARE"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
       "id": "live-qn9reh",
       "headline": "04 November, 2026 Grasim and Suzlon enter into pact to Develop, Commercialize and Scale India’s first Wind Turbines with Recyclable Blades Powered by Recyclamine® Technology. read more +",
       "summary": "An official source has published this development concerning Grasim Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
@@ -1965,35 +1860,43 @@
       "live": true
     },
     {
-      "id": "live-1ga9una",
-      "headline": "Aditya Birla Lifestyle Brands Q2 profit more than doubles to ₹53 crore",
-      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Aditya Birla Group. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Aditya Birla Group.",
+      "id": "live-vugu8t",
+      "headline": "Vodafone Idea SBI Loan: Vodafone Idea को ₹7,000 करोड़ का कर्ज दे सकता है SBI, जल्द जारी होगा मंजूरी पत्र %%sep%% %%enurl%% %%sep%% %%sitename%%",
+      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "This may alter Vodafone Idea Limited (Vi)'s capital allocation, ownership or strategic growth trajectory.",
       "bucket": "must",
       "status": "strong",
       "category": "Financial",
       "entityIds": [
-        "abg",
-        "ablbl"
+        "vi"
       ],
-      "publishedAt": "2026-10-31T07:00:00.000Z",
-      "updatedAt": "2026-11-06T11:52:31.000Z",
+      "publishedAt": "2026-11-11T08:00:00.000Z",
+      "updatedAt": "2026-11-27T14:43:00.000Z",
       "sources": [
         {
           "name": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOc2VFUGNwNkpyYTdzYU56TUVmeVltSlpMeDZqODBDTVpmZnJrTHU3TGhnWGVEZy0xUUdiSzRyS050OXNEQTNtZy04dm5pVHUzQ29zNDl6SkZwTUZxSzM4YmtDNmVBMmtQanlBVVZhV184Y01BRDJBUnFQSlliaXBiMmFJU2NDUmVsLWhkU3R4OEhPT2hQLWFaQi1iUjFNYTAxVlhUNDJucFFyX19qcDBNcGRJOFpWZThkS0xLYmR2cGNnWEZ1Y1B6ekxFc3kwNTBZaWdIQzRzcVdnMHJsdTVoN1NxLS1oVDQ50gHuAUFVX3lxTE9Ic012SWdMR2s2M3dWalZXVHRYcTcyOWZINDM2S2RNR3pSWW1DS3hLSUZjbTFLaFFDSWtvdU50UGN3X2VENkRHRk5qeWptekoyUi1vYVRIU19TanZ6dHlIOHVIVkM0UmhtWHBlMzlXZUIzNzNmOVk1dmlLU1A2Sng3dUpmdkJBN0MyUk1rS21CZXpTNG4zZ1RLeGhNZFR4VTU2R2NNdk1VMU9WTHRqQS11X3BmZ2dna25zVFYwZHJuQWZ2M3Jzd3d2OGRUSGEzUjBQMlJxMmp1S2VGVnJVMFhUSlM3VjFPb3BTZnJIc0E?oc=5",
-          "publishedAt": "2026-10-31T07:00:00.000Z",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHdlampLMWl1M3lKUUV5SDE4MW8zREJBeDNxb1FmLUc5MmZlc3lqVDRrZXIzU2tKQ2w5UDluS2tqbWsza3ozU2FoQVpaVllub1dCeWd5TkV0TEZBWmZVSVBSZU5PSnJ2OFlud29QeVJEMU1ZZFdkQ2duV01ZbFItY2U3bkdZNndNMWNiQmNOcVY5aGw1QUJxZzUzSjhlZExCb0hWa2xBVURUQUp2d2tJQ21oSkhSdjc40gG-AUFVX3lxTE9fMnJwTnM2ZUJrZW55QTBWd3p2cklObVp5RnhXQ05sRmRZSlRRZ0JGdGpicUtVdWdZWjJsR2V0VFVQRWw5NmZrRmo5bDQwbHhmeGt3MXczYVg5VUQ4dWQ3Z2JPYVdtZHQ2aWFxZ2ViVEFlTTl4N01zb2JaXzhCeDZkSUczam5weDVGV2hkb2FQR3d2Z2R3b0IxMVhUZlY2SFctWTdZcHQ2S1hwelYzaGhIanhFVm4wd2psOV9ab1E?oc=5",
+          "publishedAt": "2026-11-27T14:43:00.000Z",
           "tier": 1,
-          "provider": "Google News IN-en",
+          "provider": "Google News IN-hi",
           "channel": "news",
           "official": false
         },
         {
-          "name": "Multibagg AI",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdm55anRpeXROeWEzU0xKZG1LZjl2SGZDNnBzdmQtTmFaRElPNDNFVV9vYXBPMXpydHMzTld0V0xPNHpBRFBEUFdTNUdTMnZCbUtvZlVhcFQwSENSNUdtZ0p0V2pLdEVOTE1ic294ZjZQOXYwWUphZG1lUDl5SnR2TFB6OGRSRkp3cmpGZjRieklZVHJ3UHpEOFZvUW80UnlUZmFQUEd3?oc=5",
-          "publishedAt": "2026-11-06T11:52:31.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOampmQ1QzNGQ2NEFHMVpMSUpJWVkzdXB4YTNlV0FOOWZfeDJlcTJBcGpSOEExblU3cXNLN0FnbDBOeGR4dE9SZlVFcl9KaFNtRGxJNGxsT0xIbjJlZDMxSlRWWkQ2dEpZVF9BZ2FrekFIRmViZXBodExwelR2VExMMWdtNWJTQkQ1X3RJa0dEZDI5elJ6RElfM2ZSbmJXYV9ZR1M4bk9ZVDNFekgtTGlJOWRDalJBaTllbklpMHZtWXVCYUxWY2wzZHV6eW5hd9IB0wFBVV95cUxQSUw3MEhWMjFWeWdIZENxdHFyODlSMTdNdzJOWVh3b21seDdNaW8zSW9Rb0RERTc0czhsbHh0OVE1anBPOVNHV3UwRDYtaTk3S2RnNXVVYXJWaERVN0REcVE1RkozVE8yT0ZqMWN0cjdKUVFqay1jUnVwekFCajdKRmN1QUlLZFE3QlFyVG1BRUN2UjM4bWVYREtDbmxmOUlZZUJUZkhiMzBwTlFwNGFFWFF1VWVYeHBQUWJmeEpDX1RsMzRLREtpaGJTXzVBd0JMLUhN?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-hi",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Moneycontrol Hindi",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbDF3d0xQTUlvWHFCTVdlWFJWMDgxWmM5N1pyVnl1TmN3U3gyX3ZrT3lVelZMMTd5T2huWW9DN1dnS3BOZHlWRmVUdE9yS0U0eHlfcWROUHVxdFVlSFB4WUNnUEF4NmpvR0tfTndQc0JWZ08tVW1nc1YxTWNHb3o2UFFaWEpfZ3dTNGoxTllvd3lDY2JpbWl2dnIzYk5KTGl2dVpEQ3RuYzdTRjhiU3RreDBoWkJwcmJ5Uk9EUmFZVjE0dzluWm91bkFXSkVtOVpLNUtB0gHYAUFVX3lxTE1MT0R6ek9OSjBlanM4ZTdiQThGWjY0M1A5a1VnRHZfamdXVUJ5NThLWWF3UGdvVnVlSHlzeHNuRkF5UWZpS0JaQk9xbm5OR2o1cHoyZUJmSkkzMlFMM3E0NGxjcE5yRmZrQ3hweTE5R0RwanB5bms3VlJ3SGc3T1JBM2tjUnpSSnF5YUdUbDlxSFFQSHN5MUhiRU1aMkdhNDYtWjd4bXhhM2oybGNYeV91REtWUjZlVjdZdjBMeDZvTmgzQWQ2TXJaZmVaRmtLcHdlck1pUjVzOQ?oc=5",
+          "publishedAt": "2026-11-11T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-hi",
           "channel": "news",
           "official": false
         }
@@ -2002,7 +1905,227 @@
       "intelligence": {
         "materiality": 77,
         "certainty": 70,
-        "momentum": 20,
+        "momentum": 12,
+        "trendChange": 0,
+        "sentiment": 0,
+        "mediaTone": 0,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 5,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 31,
+          "p24": 44,
+          "p72": 60,
+          "drivers": [
+            "high strategic or reputation consequence"
+          ],
+          "posture": "AMPLIFY"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-796j01",
+      "headline": "Aditya Birla Capital opens 100th Gold Loan branch, enters Mumbai market",
+      "summary": "Published coverage across 5 distinct source domains identifies this development concerning Aditya Birla Group. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "This may alter Aditya Birla Group's capital allocation, ownership or strategic growth trajectory.",
+      "bucket": "must",
+      "status": "strong",
+      "category": "Financial",
+      "entityIds": [
+        "abg",
+        "abcl"
+      ],
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "updatedAt": "2026-11-12T09:51:00.000Z",
+      "sources": [
+        {
+          "name": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLXhiUUxJMnNmMGFjMEZCZmc4N2R5WGloNUR5V1MtQnNZenV0SEEzWkdGTzYwaWFVclZsNnd1eXNmY05zYjZOOEg5VDdTekdMUXRidmNFTmlXbGw2dG9pSTRwM2ZfU3ZFOUlOcm5kdWpWdkprRVJJaTQ4Z3JYRVRiU3JkS1FtOEJtdUNDaFpfT2lISUtGOEpJNGVVZDZGSGVPZWd5dXNfYmRRM25LS0lqMEVXQUw4WGRZZndlNmhlclkzcWJMZTRyZ2pHOTl2UzFqbWp2TzI1bnFXam9lYVHSAeQBQVVfeXFMUGEyM0pxS0k3TkhMNlR0Q2NzWDMxUVJQbnpjbml4M2NBR1RucVJOWUZES0xJMklSS09sZ3ZYVDZEeXdqRzUycTFSYVpVZWc2Q19pekRMWC1KX1BybjVzb2lZU2t1WTA4WG5MYllzaW1NNFBYR3JuVkxSbnREZk1scXpQdUtsUWJ3TDRnek1kYm43OVZuMEVHWFFQNG1mcXo1dWM0VTZCN1l0SjBXLXl6SEtsNjA1Q3pNYXdOdzlQMU1Sd2VUX3hCaW53cFM5SXNETGpCa0puZlUtbkhsdnNHNTRybTk3?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPb0l0ZGFGQzdERzV2Wjg5OU5yTXhicTZMY3VaV05IQmRfWHBNVmVKUjRORmwxaHk3c1FjTkVNTUFNX1R4MU5ZRzk1Vzc5Y0lTUkJBT0RUNnhGeDkxc0xYcUVkZ0ZMcUh6T0l4VW9KQjRrLUhnMWlKempOY3JGM2stYnNqWXpzcFhqSUQtWkpuUWhIVHFCOHpOdmVLcWZiQ3NDTnNGZHFfMm1OUW9Ta2JLNlhDRGh4NlZ0V0RLNElxTnk3c0FndGhyajNROHFfZGZtRkY00gHYAUFVX3lxTE54NkNWQ210ZXRfYk5LcFE4RU16ckswcTJudTFZVlF1YjR4d001Z25Ddm5BOWpoTEFKZ2JmR2hoMEEwMTgzcXQ5WDBKQWVnUTVibXhmY19WNWxiZHo0WlZNb181QTFwMXh0VXEyZmw1SmhRcFByOEtjcDN1Zzd6WHQxQ3psdjFvdE9lZXlSR1piMmhZYldsaFZBVTNqYjRSNGFUU3RKQ2g1NmtZSThkcUhWc0dLNkMwbWdPTE8yQ2hCTG10bWFpWlV5NncydHplcV83djlJMFVERw?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMGIwV1pDMi1VcE1tSklFako2RWQyNkZZaDVFUGcydXNnbmZieGdlUVZHaTk0ZmVjdlhtMlVmQnJzT3dVbURia2dNVG40NWNTRW9wY0lzTXpXdndOcVBDMEIwN01IaE9lNEtzNDFCVlZTOS1TbVJObUxFc1EtWmN4SXYtbTlfbnRiam5XU1JKaGpPV0ItOTNHYTd5QTVFSVNIQ3g2c3d6b0JDQ2VNQklWdUNlMTQ2S0ZFNkFENl9HTDRfTzBxZUZBVzduZ2VFRXJ6M1YtaXhJVzM0cHBsMjROc19pUHlndXR5?oc=5",
+          "publishedAt": "2026-11-12T09:51:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Rediff MoneyWiz",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX2ctS1RfcFZ2QjN2RkF2NzJqNS0yaC1Nb3dwbWlURFlaOGZQQkxWT1l0WnpyZmwwUjEyT05ZdmwxN0p3NXRkdGpvU2dGNVQyeTRfS2ptY0sxZ1JwZUdJb2Q0a3d3emJTVTFSN0JYWkl1Z2pXXzVTbXAtcTFyUTZETzdsS19uR2xIXzItb0ZMTkUtZGZCZ1FlMlhESGJ5enlXWUpoLWFaOG9FYWZ3T1VDRXVqQdIBuAFBVV95cUxOVEExb2lkZWtwdXA0UDZJakNzM196VzQyTHl0Q0pEX3liQVlDOHh6UG1sNnZPcF90S3E5Y2dab1I3TE9GdXFBS0VZbHBFVmNZT2c0T1J6RnZOQVA4QW5pMEh1bnREaWlXaXBMeHhYTGsxNkRPenRYd0tVd0VEQjh0R2FGX1VKUG5wdFdFSGdrMHBUQi1MbGlXR2NodzhaS1NiaXBQOV9UNmxVOUpGa3ZlMmdEcUEzZEFO?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVlJXVFRoNk9NU0E0VDdhQVlSUVZjVVVGTzBqVUFTdmFuZFlrbGhEa0haN1dqc19kSTJZUlNsNl9UX2xEcVJEbGE1Z1dYNE5ZOEdKc0NGT3hIRVMtV3J2dS14ZE1OcTFQeEFYckVsWW5ZLVNfUk41cUhjWnpNdmRhejNSSFZBekRmbXMxWVE4NUJLNDdjcGw3cDFsRHdLVGxoNFhTZFM1VkFld29tY2gwdFh2dw?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 5,
+      "intelligence": {
+        "materiality": 76,
+        "certainty": 76,
+        "momentum": 38,
+        "trendChange": 0,
+        "sentiment": 0,
+        "mediaTone": 0,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 5,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 52,
+          "p24": 68,
+          "p72": 77,
+          "drivers": [
+            "broad independent-source pickup",
+            "high strategic or reputation consequence"
+          ],
+          "posture": "PREPARE"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-tr2ml0",
+      "headline": "Ananya Birla IPO : अनन्या बिड़ला की स्वतंत्र माइक्रोफिन लाएगी ₹3,000 करोड़ का IPO, SEBI से मिली मंजूरी",
+      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "This could affect Ananya Birla's regulatory, legal or financial position and merits verified senior-level awareness.",
+      "bucket": "watch",
+      "status": "developing",
+      "category": "Regulatory",
+      "entityIds": [
+        "ananya-birla"
+      ],
+      "publishedAt": "2026-11-27T16:50:43.000Z",
+      "updatedAt": "2026-11-28T13:09:23.000Z",
+      "sources": [
+        {
+          "name": "NewsTak",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa1E2Y2szUnFjT21xakk1ZjRIQS1SVVNmVUZYQjN6VklvejZVQUhPa09nS1FxZ19TVlBEbjJ3V0dhRHFkTFB2a3ZhS2p6ZUlCa01xTUV0Yi0yemlQQmZIVGFENHRTTHV5UDV2Q1RIT2VSWVFCTnMwT2ZkZzl1Q25Bamx1VE5yNWJnc1VEWFBWRWdfdWl0NGN3N0lHUHBKTWR0Z2psU1VCa0dua1JubGRBNlpsN2VWV2ts0gG-AUFVX3lxTE5VX180TWtyWlQ2MFNCMjhGczBlaGxqZjZnY3loWFphZm9BeFpoNS1QcEZWUmRIdUhwWnhJeWdpODI3RFd6NDI0RlY0MjFremMzS21TYWFWU0VWSTFKRGVyYTc3WG1McURRM0hZNVBtd2l5QTRzYlpFeC1BcE9PamJBUEZvSUNQeVR3OUI4d2VQRWQtMUo5TS11VkVMTVlOVFRRMFRwX3o2ZHA0eXJScGo5bmN2U1BlREJ6YWYzNEE?oc=5",
+          "publishedAt": "2026-11-28T13:09:23.000Z",
+          "tier": 3,
+          "provider": "Google News IN-hi",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Hindustan",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMXp2cWZuMjNXSVROYU5DVHNxT19DYzRyZC1xbk9OYWdkV1ZmaXpBeE5NeW5fcFQwUWVRaG1IREp5TGNMYzJlWWpkRHRFb3J0OVhlSUlWVEpfVWxYR1d6R3pfZXlTb25YOGVGbHdEX0E4Y2FBSEJxdGZiSzV3dTRGOFl6TkRheWwtWGdYV2E1N3ZFYVNCZmk5cWZEMXQ3V1RpNWhsSzBjaVlfRmVKLWsxeWZUZ0dBa3RrZVJCa0xrV2VQN0FITE5YdXZoS3ljMlZXcnNWZ9IB2gFBVV95cUxQRklRbVJraVNHb2dJc1V5VmFfMWxYbzVRT21sMlJ3SWRtNHNSX3VzSmlCNE40Uld2NTREbEMzZFhBeWtGTFBscEVmOXQtTzJ6aXNHejRvNE9CTTNIZ0VCZ1dIZ3lMTzRfLXVLN0k4N1dvNU5EbEx6QzRiNHRjTmhfeGh2cG5YbURYMzlvMzBnNXpMcWIxZHVqVEZEMFlNZ0t1eFc4TE5YaFA1ZEc5LXpWcTgxSVpBWnBZRWNxeHdtVTNKVGgzRmlqeE9QNmxxOGhGZGJhQy15a0NjZw?oc=5",
+          "publishedAt": "2026-11-27T16:50:43.000Z",
+          "tier": 3,
+          "provider": "Google News IN-hi",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 2,
+      "intelligence": {
+        "materiality": 89,
+        "certainty": 44,
+        "momentum": 33,
+        "trendChange": 100,
+        "sentiment": 0,
+        "mediaTone": 0,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 7,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 57,
+          "p24": 78,
+          "p72": 84,
+          "drivers": [
+            "high strategic or reputation consequence",
+            "uncertainty may drive further coverage",
+            "promoter or senior-leadership involvement"
+          ],
+          "posture": "PREPARE"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-gm2mjs",
+      "headline": "Vodafone Idea Targets ₹45,000 Crore Capex by FY29 as 5G Reaches 400 Cities, Subscribers Rise to 194.4 Million",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
+      "bucket": "watch",
+      "status": "developing",
+      "category": "Operations",
+      "entityIds": [
+        "vi"
+      ],
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "updatedAt": "2026-11-13T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "TelecomLead",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSF9fRGNaTVVUdG1weUIxMDhRelE1VHpUdFQ1RXp3ZXRoQk9sc3F4WVFkYnlRUXBiNXpVMGFKTHJCMXFzVmZhZmU4S2tlTmNjVkZTTFFWRm55XzQwV3UyN1FJOUtobGZPdFhTZEUtZzh2dzJURGFUQ05fNG9tUGoxZWUwWVVsTmttRmdpZGFMT1QtSXp6bGlvUVJxRnBleEIwQmdpbXZCWXdOVlhXQzA4YWN5Q2l2U1RzZjluWDB4YnY4SEw3eld1cS1hWmRNN2pVWG1NQXJBVG9mNWJrVXpVb0NTaE05cUFS0gHwAUFVX3lxTE5kcFFzbVNyRy1XemRLcGNGTmNLWG1xZzFGd05TZS1PLWctSVQzdGd4WDZfWE1UcVJhaUtSVXFSRG8zWHAzX0t3b0l5XzMwb1BpaHdkRWNrNHF5UmtPWEdLR0JrQ0ZoemdRSGNiN0hlY1JJbTM3aURsWWJ3TWludlYtZEpDb2ZxekFjVWpZODdRQVE4eUgtaTRib1luTUxIZHQwS2NMWmhSYk9rTWltNzN2WmU3N05mazZUUFc4b2c3eUZxNjVvTnpldllNYjN2Y05HUGpGX3I3TjYtVlUyYS1XT2ZINVgzNWhEN0IwTEJzbQ?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 1,
+      "intelligence": {
+        "materiality": 88,
+        "certainty": 42,
+        "momentum": 14,
         "trendChange": 0,
         "sentiment": 7,
         "mediaTone": 7,
@@ -2013,84 +2136,17 @@
           "confidence": "unavailable",
           "coverage": "No open-public conversation samples in this event."
         },
-        "reputationImpact": 9,
+        "reputationImpact": 11,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 37,
-          "p24": 50,
-          "p72": 64,
-          "drivers": [
-            "high strategic or reputation consequence"
-          ],
-          "posture": "WATCH"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-15ra65",
-      "headline": "Ananya Birla recalls bungee jumping adventure on Koffee With Karan | Tap to know more | Inshorts",
-      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
-      "bucket": "watch",
-      "status": "developing",
-      "category": "Corporate",
-      "entityIds": [
-        "ananya-birla"
-      ],
-      "publishedAt": "2026-11-20T12:55:30.000Z",
-      "updatedAt": "2026-11-20T16:06:54.000Z",
-      "sources": [
-        {
-          "name": "Inshorts",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdmJYSXFVYVM3SmRMZlN0Z190QlRXTnFtMU0zTUFKUVZYSUxiZ3BWRXdILWt6R25uLWxZUGRXS0lrVUgxcXBKcDZwWUppbG5qVTY2dUh2dm04XzFmTG0teEduRHJaRU9qRFktTHNHX1JabEpqanY2R0FTVXdYWjRCeDRWTVpzd29uYmoySHdLUVdvYnk1OVZfQ09qQ19UOEV2TllOLUk3eWc1TU5ydmfSAbMBQVVfeXFMUEF5aW1abkpVSGNuU2JzaXZ6eTZNbHJ2OXNSUFJHeS1uMTJseGo1YzhHNGx4NldQMFB2bEFyZzk1ZjJNMHFHcTY2UHByZFB0OHVJb2NrajlTYnNYWmpsVlZlakotVmtOYTRlZUFuWHNCUzNZUUdOUGRfRzk5dWx5WEhrRzBCRmFWVWFrN21lVFdqaGJBck8wSERCM3c2c2R6b20zTGxOeDR1YkRLN1hHRkJEWnM?oc=5",
-          "publishedAt": "2026-11-20T16:06:54.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Curly Tales",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnF1cGVyVGNWRjhTOHlxNGVYeWlUSWlXWExoZUFGZ3NpeXNidkpxYUJvY3VlZzZNMW5zUlo3cnpJTW9EeTJTYWs4ODVtcnlrbUZYOUxIaWlacFItelBBMC1fNFc2Q3laTmoxZWx5bzR6VWxtazNpcjdRbDlnbGxrSjBibXZmakx3WDV6TGhINEFPRGxqZWNkVHpHZ2FJVXUxS2RGYkQ5cFZzUERVQnVJdEVEWE9rUUg3U3IzTg?oc=5",
-          "publishedAt": "2026-11-20T12:55:30.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 2,
-      "intelligence": {
-        "materiality": 91,
-        "certainty": 44,
-        "momentum": 20,
-        "trendChange": 0,
-        "sentiment": -8,
-        "mediaTone": -8,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 3,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 52,
-          "p24": 73,
-          "p72": 81,
+          "p6": 32,
+          "p24": 45,
+          "p72": 60,
           "drivers": [
             "high strategic or reputation consequence",
-            "uncertainty may drive further coverage",
-            "promoter or senior-leadership involvement"
+            "uncertainty may drive further coverage"
           ],
-          "posture": "PREPARE"
+          "posture": "AMPLIFY"
         }
       },
       "flags": [
@@ -2167,104 +2223,37 @@
       "live": true
     },
     {
-      "id": "live-aeexz7",
-      "headline": "Hindalco Q2 FY2026-27 Results: Net Profit Rises To ₹7,533 Crore",
-      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Hindalco Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Hindalco Industries Limited.",
-      "bucket": "watch",
-      "status": "developing",
-      "category": "Financial",
-      "entityIds": [
-        "hindalco"
-      ],
-      "publishedAt": "2026-11-06T08:00:00.000Z",
-      "updatedAt": "2026-11-06T08:00:00.000Z",
-      "sources": [
-        {
-          "name": "Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObnBIYzZrN1pteTZ6bXQ1ZHE4VXdRQkV0M0hqaFFwQlFpZTJVX3pLTTNZMDlaOERyZ3lTVHpTVFFhRDNzeGNWcG4yMi1naS1MOFZuM2JxSUlqVDhnSlFtWVNsSHphRjdzVlZMTmNDYnZqVXctZG9LVXRsTG1JampJQzFKcEUxQQ?oc=5",
-          "publishedAt": "2026-11-06T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "HDFC Sky",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9SNXk1OEJIUHRhOHRrMk9SVXByM0pUa3Z1TzBodzk5UHNQSnJIbmstNVJJclFSWTM2NHVtaWxJQ3Zxc0o1aThCQURfMzkyWXpmT2lGdXdrV2tUYnVmd2tMOFZsUzNVVm1COS1Cam44V204WjA4RnBXag?oc=5",
-          "publishedAt": "2026-11-06T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 2,
-      "intelligence": {
-        "materiality": 85,
-        "certainty": 44,
-        "momentum": 20,
-        "trendChange": 0,
-        "sentiment": 14,
-        "mediaTone": 14,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 14,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 36,
-          "p24": 49,
-          "p72": 63,
-          "drivers": [
-            "high strategic or reputation consequence",
-            "uncertainty may drive further coverage"
-          ],
-          "posture": "WATCH"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-tr2ml0",
-      "headline": "Ananya Birla IPO: अनन्या बिड़ला की कंपनी लाएगी ₹3,000 करोड़ का IPO, SEBI से मिली मंजूरी",
+      "id": "live-16tp54x",
+      "headline": "Koffee With Karan S9: Ananya Birla Recalls 216-Metre Bungee Jumping Adventure In South Africa",
       "summary": "Published coverage across 1 distinct source domain identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "This could affect Ananya Birla's regulatory, legal or financial position and merits verified senior-level awareness.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
       "bucket": "watch",
       "status": "developing",
-      "category": "Regulatory",
+      "category": "Corporate",
       "entityIds": [
         "ananya-birla"
       ],
-      "publishedAt": "2026-11-27T16:50:43.000Z",
-      "updatedAt": "2026-11-27T16:50:43.000Z",
+      "publishedAt": "2026-11-20T12:55:30.000Z",
+      "updatedAt": "2026-11-20T12:55:30.000Z",
       "sources": [
         {
-          "name": "Hindustan",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMXp2cWZuMjNXSVROYU5DVHNxT19DYzRyZC1xbk9OYWdkV1ZmaXpBeE5NeW5fcFQwUWVRaG1IREp5TGNMYzJlWWpkRHRFb3J0OVhlSUlWVEpfVWxYR1d6R3pfZXlTb25YOGVGbHdEX0E4Y2FBSEJxdGZiSzV3dTRGOFl6TkRheWwtWGdYV2E1N3ZFYVNCZmk5cWZEMXQ3V1RpNWhsSzBjaVlfRmVKLWsxeWZUZ0dBa3RrZVJCa0xrV2VQN0FITE5YdXZoS3ljMlZXcnNWZ9IB2gFBVV95cUxQRklRbVJraVNHb2dJc1V5VmFfMWxYbzVRT21sMlJ3SWRtNHNSX3VzSmlCNE40Uld2NTREbEMzZFhBeWtGTFBscEVmOXQtTzJ6aXNHejRvNE9CTTNIZ0VCZ1dIZ3lMTzRfLXVLN0k4N1dvNU5EbEx6QzRiNHRjTmhfeGh2cG5YbURYMzlvMzBnNXpMcWIxZHVqVEZEMFlNZ0t1eFc4TE5YaFA1ZEc5LXpWcTgxSVpBWnBZRWNxeHdtVTNKVGgzRmlqeE9QNmxxOGhGZGJhQy15a0NjZw?oc=5",
-          "publishedAt": "2026-11-27T16:50:43.000Z",
+          "name": "Curly Tales",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnF1cGVyVGNWRjhTOHlxNGVYeWlUSWlXWExoZUFGZ3NpeXNidkpxYUJvY3VlZzZNMW5zUlo3cnpJTW9EeTJTYWs4ODVtcnlrbUZYOUxIaWlacFItelBBMC1fNFc2Q3laTmoxZWx5bzR6VWxtazNpcjdRbDlnbGxrSjBibXZmakx3WDV6TGhINEFPRGxqZWNkVHpHZ2FJVXUxS2RGYkQ5cFZzUERVQnVJdEVEWE9rUUg3U3IzTg?oc=5",
+          "publishedAt": "2026-11-20T12:55:30.000Z",
           "tier": 3,
-          "provider": "Google News IN-hi",
+          "provider": "Google News IN-en",
           "channel": "news",
           "official": false
         }
       ],
       "sourceCount": 1,
       "intelligence": {
-        "materiality": 82,
+        "materiality": 84,
         "certainty": 42,
-        "momentum": 17,
-        "trendChange": -100,
-        "sentiment": 0,
-        "mediaTone": 0,
+        "momentum": 14,
+        "trendChange": 0,
+        "sentiment": -8,
+        "mediaTone": -8,
         "publicSentiment": {
           "score": null,
           "sampleSize": 0,
@@ -2272,10 +2261,10 @@
           "confidence": "unavailable",
           "coverage": "No open-public conversation samples in this event."
         },
-        "reputationImpact": 6,
+        "reputationImpact": 2,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 44,
+          "p6": 43,
           "p24": 62,
           "p72": 73,
           "drivers": [
@@ -2284,122 +2273,6 @@
             "promoter or senior-leadership involvement"
           ],
           "posture": "WATCH"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-z75k9p",
-      "headline": "Vodafone Idea 5G Spectrum vs Ghana $240M Sale",
-      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
-      "bucket": "watch",
-      "status": "developing",
-      "category": "M&A",
-      "entityIds": [
-        "vi"
-      ],
-      "publishedAt": "2026-11-26T05:39:57.000Z",
-      "updatedAt": "2026-11-26T05:39:57.000Z",
-      "sources": [
-        {
-          "name": "shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR05rYVVNcTd5V3VQTHlCWVk5dUJCNmxvNWRFNmszNU5qeVRKSnlISGVqODg4T0FIWXFMWktCM3dXZzZ1VV9GNEhNZnZCbTlJbG1nb1RzS2tEMTZOVlVqdHI4Q0NFNjVWbWJJdlR1TmRyUXNHTTFtT0hjZEgzZTFkWWRGWUVhcHVhdkQxWS1RMA?oc=5",
-          "publishedAt": "2026-11-26T05:39:57.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 1,
-      "intelligence": {
-        "materiality": 82,
-        "certainty": 42,
-        "momentum": 14,
-        "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 6,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 29,
-          "p24": 40,
-          "p72": 57,
-          "drivers": [
-            "high strategic or reputation consequence",
-            "uncertainty may drive further coverage"
-          ],
-          "posture": "AMPLIFY"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-lhd49h",
-      "headline": "Telecom news: Vodafone Idea, 5G Spectrum Sales in Ghana, Cell C, Melon Mobile",
-      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
-      "bucket": "watch",
-      "status": "developing",
-      "category": "M&A",
-      "entityIds": [
-        "vi"
-      ],
-      "publishedAt": "2026-11-26T05:02:37.000Z",
-      "updatedAt": "2026-11-26T05:02:37.000Z",
-      "sources": [
-        {
-          "name": "TelecomLead",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOWxwbmRqUjR4ZFR1YTBmaWkyN3ZFRUxaM2VseVJpemVZbXZJSGVacXdiRWJLU1JuZEM5Yzlxa1VxN3Z6a2JpbVlyakdlQm1MazJEZ0pvOXFLSFpyODN2VURtQmpfb1R2UkF3WDNFSmF5R3ozaER4QlBtVmdPTjlQSGVVTFk0cm85OTg0R3g0UzJhYnRTUEdLZDU4N0tUM3FpX041eDc2QXdSS3BXQVHSAbYBQVVfeXFMUFRXaWFJM19keGlUNl9nWWd0SUgwV1BRanROeTRfMXM3VmluREh0bkxpa2d3aWxPLVNhSEJfX3EtWlNXSHgwZ2lhSVJiN2dsUjlTQjJHVXV3LWFPQm5qQVZPb2QzVmdtOEVscDU0Q3FnUVJEN3A2ZFF0QXlDVUtMNDZPajQxei0yREZTNzcxRHhzVUpVYU9jbmRpMFlRUXp1c1FSZ1VvSW5taTZISTlab19Bd2s3OFE?oc=5",
-          "publishedAt": "2026-11-26T05:02:37.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 1,
-      "intelligence": {
-        "materiality": 82,
-        "certainty": 42,
-        "momentum": 14,
-        "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 6,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 29,
-          "p24": 40,
-          "p72": 57,
-          "drivers": [
-            "high strategic or reputation consequence",
-            "uncertainty may drive further coverage"
-          ],
-          "posture": "AMPLIFY"
         }
       },
       "flags": [
@@ -2643,101 +2516,52 @@
       "live": true
     },
     {
-      "id": "live-t6jti4",
-      "headline": "Hindalco Industries Q2 profit soars 59% YoY to ₹7,532 crore, Aluminium Upstream EBITDA grows 55%",
-      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Hindalco Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Hindalco Industries Limited.",
+      "id": "live-1qm6qpq",
+      "headline": "Dr Parthasarathy V S Appointed Independent Director at Vodafone Idea Limited",
+      "summary": "Published coverage across 3 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "Senior-leadership developments can change governance, accountability and external narrative around Vodafone Idea Limited (Vi).",
       "bucket": "watch",
       "status": "developing",
-      "category": "Financial",
+      "category": "Leadership",
       "entityIds": [
-        "hindalco"
+        "vi"
       ],
-      "publishedAt": "2026-11-06T08:00:00.000Z",
-      "updatedAt": "2026-11-06T08:00:00.000Z",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "updatedAt": "2026-11-28T10:44:01.000Z",
       "sources": [
         {
-          "name": "Upstox",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWlJjUkxwaU1ya2J1TW1mYjdSaGN2UVJTMFJTMzFrVkVVMmd0LTgwZkFMcmZiUy1qSEl0OVRocE5scFpOb2RFRXhRdGswQS1MMTJFMTNqT3loUV9lZ215Q2o0NkFrbFJjRlAzR0RTN2d3Q3E2NXBSOGI4LUpFQUk2aW03SlFDbUZuQ2hEQl9pU28tZHpkcWpRVWMyU3M0NUtEdUJhMENBMGRzWGpsbHJlUzV4OG1ic3RlbWxOajMxRlItX2U4WnZaLW9DdXhLSjVKZ21TTGVLU1RneU12T1l4Q3dTWExxUjVxdEE?oc=5",
-          "publishedAt": "2026-11-06T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 1,
-      "intelligence": {
-        "materiality": 76,
-        "certainty": 42,
-        "momentum": 14,
-        "trendChange": 0,
-        "sentiment": 7,
-        "mediaTone": 7,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 9,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 26,
-          "p24": 35,
-          "p72": 53,
-          "drivers": [
-            "high strategic or reputation consequence",
-            "uncertainty may drive further coverage"
-          ],
-          "posture": "AMPLIFY"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-5rqk8i",
-      "headline": "Ananya Birla on Ranveer Singh’s 'Pralay' and 'Main Vaapas Aaunga' Box-Office Run on ‘Koffee With Karan’",
-      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
-      "bucket": "watch",
-      "status": "developing",
-      "category": "Corporate",
-      "entityIds": [
-        "ananya-birla"
-      ],
-      "publishedAt": "2026-11-20T10:05:57.000Z",
-      "updatedAt": "2026-11-20T11:59:50.000Z",
-      "sources": [
-        {
-          "name": "IMDb",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaUVlMcEJLazlzNmM5M2UtYnJwMl96NHd3d3JVTEp1MUVTcWticUVOVl9OUU01LTFpVm5mNDFvRmJNVi0wNHhXVS1lekd1QQ?oc=5",
-          "publishedAt": "2026-11-20T11:59:50.000Z",
+          "name": "https://hrtoday.in/",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM25GVWw0bW0zeUtuTEZkUHJzZWlmeTM2OFdSQXlzU1puY0pqbFJsVXFDTklFcnUtWm5DR0lwbHBZbkN0SV9lNURScE1tWHlIUnIxQmxXeHpHOEdTZnlTNkllSTA3cUg5UV9TQW5QLVdyQkZhcHJlR3hrcFdqZjVZcXhHeW15OWJYNHlRRm9PMFFtNEE5ZWZtcm9RWFY?oc=5",
+          "publishedAt": "2026-11-28T10:44:01.000Z",
           "tier": 3,
           "provider": "Google News IN-en",
           "channel": "news",
           "official": false
         },
         {
-          "name": "The Hollywood Reporter India",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbXZHV1lIVGZ4Q1pldEttN2tyZS0ybTUxc2tKcHlRUm40OUZkcTI5UmRGcXFnd2dxejdDejlmdDNMMjVlSVNQWlBTYXJKb2FLaTdUZFpFQjB1U1JkbFdqWWFrS3JGLXlXS1Q0dmhQVXR6X0dITjk2eV9GeWhJTFJNZWhSbGFTZzBfWXJ4XzBsaVRNc0wyUmdmSUs4ZGFEMUZIMVZXQk9yT2RacTAyQllnY3hiNFpNY3ZOa2p2TlJHVVBWTE1LWEZ1eVdPMGpycDhNay1FU1BTc3pOYzJ0YU5DSkVCaFpCNzTSAfQBQVVfeXFMTWZNLVZPcEV5alpvcUVOSEs4VDdEOTQ3cFQtN3RHUU5aV3FvenBfME1wT3RSNjNXSGhKMVo2bE9SbUdfQ3ZXN2pnZ2Q2RkdQZUNJTzhXc1RUSnE2SmpibGJNNUlJdm43U1NoN3FLQWp1MG9pVVJHdkZlZWZOYkJEYXJiWmluSGFZenVMVEE4TTNheGtfQ2JqcEtpSWxoLVRUb2t1SkJuRkJoMlJDV3BpM0ZVdWlsejRVQVVEZnNRekt4RU9saDlGejg5Y0UzZ3gzVEdBUUloUWxKNDRrWjRnSEZGY2lrendTLUFvT3U1WlJiSVp3Zg?oc=5",
-          "publishedAt": "2026-11-20T10:05:57.000Z",
+          "name": "BW People",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGhiQmRqeWdkRXRlcm1qNDVMd0VHdDBTc3M1cFZKclJBLWUzcWtFSV82aVYySmctZWdQQXdqZUNmanNna3RnZ2RXMXo5RUFmcldrM3ViU3RHT3NOeW93WEFleF9iOGswY0ZrNFNuUjBFVlpXZVNBTmNfb3J1c3NCYjNxVFllYzlncWh0Y1VfTWNiTnFWN014VmF5djVhRVpjNC1NVTFB?oc=5",
+          "publishedAt": "2026-11-28T06:01:30.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQamE0TjJLUEk2aXppajVfN2VQWUJJd0VvMlVKM2tLTXpDbXA3RXd4bUlxY0NhNzJSOWpLOGtQMy11Wk0yZUkwSkFXXzhnMVktMTY1SzJWYTlXMlNaTUNZUWs1aDJKZ3BBRFkzWG92WTFFdnM0OUNFcy1nQVBuRkVKaDNXZGphV0dfWWt3WGR1cFBwVW9JcVVRaWpZRldPSzJvUjd3aUk5OHVKbkQ2bktmVFlrM29uOHAwVTVUQzdB?oc=5",
+          "publishedAt": "2026-11-12T08:00:00.000Z",
           "tier": 3,
           "provider": "Google News IN-en",
           "channel": "news",
           "official": false
         }
       ],
-      "sourceCount": 2,
+      "sourceCount": 3,
       "intelligence": {
         "materiality": 75,
-        "certainty": 44,
-        "momentum": 20,
+        "certainty": 50,
+        "momentum": 40,
         "trendChange": 0,
         "sentiment": 0,
         "mediaTone": 0,
@@ -2751,13 +2575,12 @@
         "reputationImpact": 5,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 44,
-          "p24": 61,
-          "p72": 72,
+          "p6": 45,
+          "p24": 58,
+          "p72": 70,
           "drivers": [
             "high strategic or reputation consequence",
-            "uncertainty may drive further coverage",
-            "promoter or senior-leadership involvement"
+            "uncertainty may drive further coverage"
           ],
           "posture": "WATCH"
         }
@@ -2780,7 +2603,7 @@
         "ananya-birla"
       ],
       "publishedAt": "2026-11-15T08:55:15.000Z",
-      "updatedAt": "2026-11-19T13:40:50.000Z",
+      "updatedAt": "2026-11-20T08:00:00.000Z",
       "sources": [
         {
           "name": "NDTV",
@@ -2794,7 +2617,7 @@
         {
           "name": "Prabhat Khabar",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQmwzSmdxdEFVZ1F2SHJVRWp6UHByc3RFemp5MTd3V2dOWDhvcEVxREtTYm5wdUVKcXpiM2s5dVNuN3I3YWtiR3NpVUpKckhwYTVrdmVRLTFiNElubGFCQjliT0FkejFDbk03STNOT3lKd05oT2JOdk1zeF9Qc21LdXpIREJ2MndPMUFJbUpXV216QjF1aTR3T1E1ZHFlTU1KTGxYZlhfRW1lcUlfMWVITmtJX0ZtS0t5aEZTd0dnRdIBxAFBVV95cUxOak90aWtpYUt1SkVGQ05kd25WSDBsbGZpSEM5MThuNnNlaUx5MzMtZjhMUVNCZkN4VmNuZ2l5WVMyQklsV3UwOWNDMkZfSE5McGZHcUxTWEF0bGo0UDhFUmNrOTZ6RkZjRTJ4d2JoWFJwWVJGSUhod3ZmQmRTQjBpMTBZOW1XYTZETHE1c09uMlIwMHdPck9odW5ISEhKUkZHVW9QTWdEVXFZOWFNMXB3RzBud1E5VVBmUjQyZV8yRUF6TE1I?oc=5",
-          "publishedAt": "2026-11-19T13:40:50.000Z",
+          "publishedAt": "2026-11-20T08:00:00.000Z",
           "tier": 3,
           "provider": "Google News IN-hi",
           "channel": "news",
@@ -2845,8 +2668,65 @@
       "live": true
     },
     {
-      "id": "live-11curti",
-      "headline": "Ananya Birla lives in Rs 425 crore Mumbai mansion Jatia House: Inside the luxurious property featuring Eur",
+      "id": "live-1pmaa6w",
+      "headline": "Vodafone Idea Q1FY27 Results: Revenue up 6% to ₹11,689 crore",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
+      "bucket": "watch",
+      "status": "developing",
+      "category": "Financial",
+      "entityIds": [
+        "vi"
+      ],
+      "publishedAt": "2026-11-28T05:45:18.000Z",
+      "updatedAt": "2026-11-28T05:45:18.000Z",
+      "sources": [
+        {
+          "name": "scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTS14UE1JZHo4T2d3ZmZyeEdPT1MycG9jVTIxdUxzcnhGOW56UDBxeVFPYUJrUG5sV2d6QzQ3UGUzOUlWcGZhSTBjSEFzY2pmSEFvb3JlY1hrZGliOHFfTGxmMmxsbk9uMm1faTRWRW5PRkZaODYtOTAyeFF2c01JbDlZdXNtbDZOWC1oTlhPbURIZTktMHdscnNUX3AtbzZRYWFxXzdkdmF0bFRUTVNTcA?oc=5",
+          "publishedAt": "2026-11-28T05:45:18.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 1,
+      "intelligence": {
+        "materiality": 74,
+        "certainty": 42,
+        "momentum": 17,
+        "trendChange": -100,
+        "sentiment": 0,
+        "mediaTone": 0,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 4,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 27,
+          "p24": 36,
+          "p72": 54,
+          "drivers": [
+            "uncertainty may drive further coverage"
+          ],
+          "posture": "AMPLIFY"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-ryt1nh",
+      "headline": "Farah Khan Gifts Ananya Birla A Rs 50,000 Jaipur Watch During Rs 425 Crore Mumbai Mansion Tour",
       "summary": "Published coverage across 1 distinct source domain identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
       "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
       "bucket": "watch",
@@ -2859,8 +2739,8 @@
       "updatedAt": "2026-11-17T08:00:00.000Z",
       "sources": [
         {
-          "name": "The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNNDV0SEdzMmczZXVRUGRrSlU2M1ZUcXNkbmlJWEFXTjdIMzVxc0tnOE50N2ZDMnhRVWZsY0R5enJ1V1lPYzdiZGRoQVpuelpXLV9maEV6Z2tGQXlqMnZSc21fS29sWUFkRWJjdFdxdWllb2FDakxMY3RmUE5pMVNZZWY0cVFnN1lpQmJKd2tEcE01bzFOaHQ2TzVFTy1KR1NDUkVUQUM2aVl0TUNCNGJ2X3dOcEtvLXN4YU5UaEdfYmx2MGVPSURYNklXejdyMlZweGdhbFgwOGtxWnpRTmJHNzBSSnNQeGY3bWF1TzJjYlAxb0JnQmJUZU13cEcxdmhveVFrbGhEdFJPSlRoQVQ2WXpHTEVud3pZVWFiM0s4WFhpXzZ2QWdBdzJvQUlIVDVwMVNiNUVWbm02ZFUtN1BTbFJaYlRibmZhQmk5eG4wS0VFYTdrNWF3OXF2S2I4cFBGazRkR3pZYmp6WTZZelHSAfMCQVVfeXFMTURkd2VzQkpzMnNObkN1N3h5eWM2WF8wS2pwZ1ZrYllBb0lHQTJRaHhRWFdMS3VfOVV1REoxQkFaYVR1bm5PRERndmJhR3VGWEh3Q2diOU5sOTV3ci1wRDhWdVZlbnBTZE11UVpLV3FsOVhUd29xNFQ0Mlp3RWR0Nlp4djZNYVVTR0dFQW03RU5rdjk3N0hmbzR0b1BJdnVtMnVCeGlLZm1YSV82aTI0T0RpLTMzZXJkcWY3a2M4bnR2UFUwY2hRY1VfLWdlWUNHUFRSRkREU2JCNjRKTWVMajF5VW1CZTVWZXhGSDRrWjJxT000Mlo2bTk5bE1wNzJTWjJGb1MwdTd5djV2TUkyU0xhSnBOTzZ1VDlDcFFab0dQNzFRazdxc1JDOTNJLVJYcXozUmpQeFVwNjdFQm1uWkZueTc5b28tWktWZ0VMX0hvY1NrQWJWTjBTY3dpc3JzVkZaanFzRktFZ0ZqLURZR2ZWb3M?oc=5",
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFNMeDg5Nzloc2ZDcUtscDAwVnFhVzg5YlZVNHZ6bnR0YU1QT0k2ZUh4QjQ4MUFFNl9tbEVjUFlUQUVKdlNHOWxtV0RWVVpLX2x4RS1kRXNxSE5GeUZJbVBTaC1NN0FWVzQyUWw0Y2k3WjVZUTVVNUt6QnZablBQUmFRTUlyQUNEcTk5R1d5T1lTTlUwdTFEblpxVlhuUndLNUQ2QndHS1FRcEVTeGh0U1R3UGRsVWhkREwxMk95dWdUX3EtX1lFdFVOLTVtQlXSAdcBQVVfeXFMT0E2RTNIdDUzM1NMQWJWX3lpU0l5Y1dhRFhkUmpFLU9JNU1PZzREODc0N081R3o2Y04yQXR1clFQRG5mZVItNWlwNWJaSnN2VVVCME0zUmdKRmlEUGtCMm03UUUxa1Y2QnBsTmZFSUhsemhfZjFFaFY5UHdjZjZGUVUyLTE2cVBIS3FKUXg3X2VzWWpPUHdqemMyR1FsMmh0dDh4TmZJaHZqYlVQc2g3RlYzYUpoQVpiNzdEUUxBaExpQmlQdUZCdHBvODRVMHkzUUF1blNmQUE?oc=5",
           "publishedAt": "2026-11-17T08:00:00.000Z",
           "tier": 1,
           "provider": "Google News IN-en",
@@ -2902,23 +2782,23 @@
       "live": true
     },
     {
-      "id": "live-wyeo5y",
-      "headline": "India's Vodafone Idea narrows quarterly loss on bigger per-user revenue",
-      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
+      "id": "live-1oy29wv",
+      "headline": "Inside Ananya Birla's Mansion, Bought For Rs 425 Crore, With MF Husain Artwork, Ganpati Idol, Marble Staircase",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
       "bucket": "watch",
       "status": "strong",
-      "category": "Financial",
+      "category": "Corporate",
       "entityIds": [
-        "vi"
+        "ananya-birla"
       ],
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "updatedAt": "2026-11-12T08:00:00.000Z",
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "updatedAt": "2026-11-17T08:00:00.000Z",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3ZpMGg1ZFRicnQ0SnVVUjhHejBQMzRTVHl4ZF9vY09EUTY1d1ZsYWNDbXJFTnNTMTJsbkkySnRqSC1pRkhwS2FYTVJVS3I1UWNnLU5TcXBqOVVjb01xQ0RiRGVNYUFwUnJVSzFDSEdfekhJVzRjRm1KMkEtbUhpRU9KeWgtdm52LUVMZDZmcmcyQ18ySDFlSTZ3YnhwNkU4QmJNUTU0NVo0NWlMZjRjbGlLQ3RDUQ?oc=5",
-          "publishedAt": "2026-11-12T08:00:00.000Z",
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRUpiTkpCaUJaelFiSnpxUnJOVFBQQnNPeGJTZlNHZGhjOTVpd0I2amNUYkN6NXQwbzMyYWplX0stQlR5T2dvMFRhcHZtRnRCRVNySmFmOFhhVTI4MTdOX29DWVVmZ3lYa2k3X0lYT1pvY1poM0hvNUJTbmJoV2tLVlhBM2Jpal9OLTl0RklkcWlHT0F2WlNtRDhRR2laSmMwcVJMMkpXMjBCckJXWjdqTHVqTkptQ2NBUjkyclV5c2FPVmR0eS1GWTdmdFpPVUNrTG1ZNTdselZFNU5BSHfSAeYBQVVfeXFMTWI1cVBiZk1zdlV6YUpXY25FUE5oaXBSY3czZkFkRERla3JqOWYybUNYUWN4U29YTEs5S1V2cDBiQVR4UnBfVUtOajVtRUtfR2ZHV0c3U0lydWNWNXFfRXBzX1pKa1pGQW9wUllOZmxzQ2NSYU9PcEllQ0xJX2c4eHV2Y2o3UTZWNVBJalljNHJLMDBxTXV6NFJsVmlxM3JxTUhYSlRPd1IyaTJ3S3ItV2R2MmpqN2kyWTV3anMxM2hnUUlPTkE1S0Z4UlB6QnVlYnh3YlFCSHJHZGJrX1Z5WXJxcDBRanc?oc=5",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
           "tier": 1,
           "provider": "Google News IN-en",
           "channel": "news",
@@ -2931,8 +2811,8 @@
         "certainty": 68,
         "momentum": 14,
         "trendChange": 0,
-        "sentiment": -8,
-        "mediaTone": -8,
+        "sentiment": 0,
+        "mediaTone": 0,
         "publicSentiment": {
           "score": null,
           "sampleSize": 0,
@@ -2940,16 +2820,16 @@
           "confidence": "unavailable",
           "coverage": "No open-public conversation samples in this event."
         },
-        "reputationImpact": 0,
+        "reputationImpact": 4,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 29,
-          "p24": 40,
-          "p72": 57,
+          "p6": 42,
+          "p24": 60,
+          "p72": 71,
           "drivers": [
-            "incremental relevance with limited momentum"
+            "promoter or senior-leadership involvement"
           ],
-          "posture": "AMPLIFY"
+          "posture": "WATCH"
         }
       },
       "flags": [
@@ -3073,92 +2953,6 @@
       "live": true
     },
     {
-      "id": "live-lvjsm0",
-      "headline": "Hindalco Industries Reappoints Satish Pai as Managing Director",
-      "summary": "Published coverage across 4 distinct source domains identifies this development concerning Hindalco Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "Senior-leadership developments can change governance, accountability and external narrative around Hindalco Industries Limited.",
-      "bucket": "watch",
-      "status": "developing",
-      "category": "Leadership",
-      "entityIds": [
-        "hindalco",
-        "satish-pai"
-      ],
-      "publishedAt": "2026-11-23T13:35:55.000Z",
-      "updatedAt": "2026-11-25T10:39:20.000Z",
-      "sources": [
-        {
-          "name": "Chemical Industry Digest",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX2xkM2txeFB4MUt2MlkxOVpXekhIN0E1NGFzeTJZRHZxa2RnTXFZeWJzaklzWG1HUERHdUQzVVRDbk80TFk1YUFIVHlaVnIzSFlwNUwzZEtEMlZla2F6X1JIblVJNi1yNmJzTWtNMGc1UGJieUZ2OGJsWlVQRk5zbzBTSDlmWk94bDQ0blQtS0ZVUQ?oc=5",
-          "publishedAt": "2026-11-25T10:39:20.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Machine Maker",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDJfbW4tOVpieEw5Z21kdnNKeFE3MWFqMEZKMmdYd1drQkZRUjVfSmZNd2FTeHYzelhhNjgtMmh1OTNJekFwdk5BcDNjUVVBWUtoRVJHUy1hV2hjMUl5WFVSa3BQWnZiQmVSMkVPdmN1Q0lseWFZdUJ3YTh0YlNIWFFfTUhZdDR2clEzSXd3?oc=5",
-          "publishedAt": "2026-11-24T06:57:59.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Zee Business",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTTEyQUcyVjR2VFFKV2p3YmpYUDdvYlBGSjJTTXJwZEdDRmtVelRXbUZhdTAyQVR0b3NjX2pXZHM2MDZicjVzRzl5VE9IUmUzcUdIalJIYi01UllQc3Bzd0lfeV9pWmE3OXBmUnBqb3JoU3pia1gwOWdJWWVxeWtIRW1Wa2lZcEMxcGNVeFR3N3Brb1JJZk1GOE00bVdQM2VtY01Vc1V5M01TSkVlbTFYYlNyVkxrNGt4VEdpNWRFOVZocDJJa0FQOHhR?oc=5",
-          "publishedAt": "2026-11-24T06:42:37.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTkwxa0tKdElaOEtGZEhLOWFlM191eF9NUEdrNk94bFhpOWlSQWd6RHN3aHJ6ZHAyUVU4OWdoMEVDaU1YVzA2Vm4yTVR3LUFBZzNTTVVfVEhQQ2owMUFtd1V2enFBWHB3X0F1di1BUmFicDdMQkdRN3pXUHNzd0xWSHF4TlpSNkhEOUdBblRPZ0pTQUZHWmRUVmVra1I3YmF4SnlXejQtSWtnd0dKV0dwRXF2OS1VMDJGRk1IdC1QYUZ6NWN0?oc=5",
-          "publishedAt": "2026-11-23T13:35:55.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 4,
-      "intelligence": {
-        "materiality": 72,
-        "certainty": 48,
-        "momentum": 32,
-        "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 4,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 52,
-          "p24": 70,
-          "p72": 78,
-          "drivers": [
-            "uncertainty may drive further coverage",
-            "promoter or senior-leadership involvement"
-          ],
-          "posture": "PREPARE"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
       "id": "live-1gn48z5",
       "headline": "TRAI Drive Test: Reliance Jio Leads 5G Download Speed, Airtel Tops Upload, Vodafone Idea Excels in Call Quality in Noida and Ghaziabad",
       "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
@@ -3171,13 +2965,31 @@
         "bharti-airtel",
         "reliance-jio"
       ],
-      "publishedAt": "2026-11-25T10:12:03.000Z",
+      "publishedAt": "2026-11-05T08:00:00.000Z",
       "updatedAt": "2026-11-25T10:12:03.000Z",
       "sources": [
         {
           "name": "TelecomLead",
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcnJFbVBDbTJXQWhRY0hNZVNHNmpxdzZLQWRsRHZaQjJ4VHp3VUZJWThzTl8yaVhSS2xPQUxaY0wwV2NDa01FQ1hHT1YzNkljRnJZVFZFT1lkZGJhVG9oN29JMnlwODE3R04yR2tENUs5T0lKVEx3NEIzQ3BMckJESDgyTndzR3YxRjFUV25WRU1hRTRpMGl4U2owUmoxLXhUTmcwRzNncmthVjRqRW9kcGNtRG1hcXMyZDFLQzZ0aGV5YnFENkFQcFRBcUtBUWlJZ2tMT19PcHFkOXJ1ZW5PSUMwLTRmaEhiYnpyOVRWU3lkTnNhMDQ4b0tPVEFjMlhOUm9nNl9OR2xJUFnSAZMCQVVfeXFMT3J2XzBFb1BUb3hrQlpNTS1VbjVlV1Bpd01KaFBOTFh4eDltdF9zcHhhcGk5V09PdnBzQXR2LUFKNTl6S3dtNml3RUNhVjhmSjhrV2ZNU2ZOdzF3LXBDeWw5d1RZV2VWUVVvVHhWU3hrWmlLdlM0VXM3RDdSVmpkRXM1UDNCeHBxOWdHTjN2R3diYXhOUTlEUC1DZHBiRnhNaVh4MGpJMjNPS1VXSlhhcWZLOW1BUXJXYlRoQXFPRHhfcldPUXZsUm56SWZnd3F4Q3dIZnM1UUI1X0Y5TWxoVWZqNnMxOENpVE43bEliVWlfcFNrSTdseWdWU3BFa1h6U0pSbmEtMnJxU0haQ1FrdXZJb2c?oc=5",
           "publishedAt": "2026-11-25T10:12:03.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "TelecomLead",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPTzlTUGdWS1psVVAyVWNXYm1RbjRjZTNSY0RLVUFuazUwX3E2UnlXRHNuaDk0MG4wOXRjam81dHhra3A0RzNiLVEzU1JwT1E4cHN5TnloY2pFN3l1M3pCUjAyc1BreC04YXZYd2w4T1VNbFVSSlFRaUlXUk5NbmUyWVdROHpLUENmUTc1X1RZd3FJbDdjMElLV2xWYnc0cjA2MDY2OERMZzBmS2twenZTUkpYeF8yZGcteFAyMjF1TzZKX2FBb1VCYXBwRGFYMUs1bFFDR3NzWmdJN3NtS0FXaWk5NUItcXpTR2IyLUkzcFRHMGx2SmloaUwwN3lhMkcxNVlzMVFod9IBjwJBVV95cUxOamwwVGlGZDEwLUstWEg4MEMtcE1SeUxJREZaOFUwT1NQZlhvcTJDS1kwRDFmbWlqeVJfM19EQlFadkFMaFkxLThtVEV2UUlacXZUVS1VdVZGMmhyaFZKekxHN3VnTVI3YUozYzdMN2dVdkRBOGhTWFM2Y0NtUkc3dnZCN0RTTUhDQU10V2JpOVNPVWdUSkdCenJxU2Vyd19Va1M3YVVhVUtTbU9TREZtbUpqZDdqOVdEQk11MURxX3ZNTEFqR1l0Q29MSFF5bFdidVV0SC1oOFZNV0hncWhWTHo4dldxTWFrdTFPX01UanpxWE5RQ2tSRTI5RzlvWm90Uk10V1BBcTlYRjF0dWxR?oc=5",
+          "publishedAt": "2026-11-10T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "TelecomLead",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSjJodlpPOWhQbE44cGYtX0RMcXBiVDZ2T3NPRFBTM1ZmWEM0c1I5blFBUnpWZ1laLWF4aFByZHktTmJTcDRCd1NDdEhYbEdweVBaeU5SejJxNTI3YlRyemFqajEzZERmQ2hRZDhIdlZvNzZkeVZoR3F0dmFiVmg4WmExNXIxTll4eHRobng1ZnhMSnNvNEFucVdYWlYxRnJfSnlCVDVFcjctRzNfX28xR1JnSkNrMlhiWUpTc2h2NkZ3T0xnNGlHamVPcUFEM3NDdDRZS200SWlSWm1JT0tvOFVndDhhaUNGN25CYTFBTjFwVDDSAfsBQVVfeXFMUENvRV9QVEJ1Um5CRmNfWGlJaFdDc2Nqa2dVbEdIMGRaT2Y0UTQ2bmNDUnN0ZWNSakpSNzJScXo0MEhHb2R0LXdOb3M5eEJQUkU4Sk82NUQ1S09pZUZuXzdoSTU5bURxRmtnZVhtT2N4WUpZcFZBYVN5aENVWDJEVVhzc3VUR044aFlrbEdaUlltQkg0aUVPZXJvbk4xOUhPRlM0XzJ5SkJFVUF1eEJWWVlEbm0wRFRjYlVQWmU3UGFYRi01dkhwbFNkYXRzN19kMHhBbnBJUUpfV29Fak42aVlKVGJuY3h1cV95d2ptcGlTdlJreVBKVEJzTGc?oc=5",
+          "publishedAt": "2026-11-05T08:00:00.000Z",
           "tier": 3,
           "provider": "Google News IN-en",
           "channel": "news",
@@ -3190,8 +3002,8 @@
         "certainty": 42,
         "momentum": 14,
         "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
+        "sentiment": -5,
+        "mediaTone": -5,
         "publicSentiment": {
           "score": null,
           "sampleSize": 0,
@@ -3199,7 +3011,7 @@
           "confidence": "unavailable",
           "coverage": "No open-public conversation samples in this event."
         },
-        "reputationImpact": 4,
+        "reputationImpact": 1,
         "narrativeAlignment": 100,
         "prediction": {
           "p6": 24,
@@ -3233,7 +3045,7 @@
       "sources": [
         {
           "name": "Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQS0tNdkdRdXBfYUJxSEk4d3hBRk5HWjBhaHJ0RDFzUmJ1NWx0M2dTc3cwRUZXdkw5c193Z29FX05vR1d4LWtqYm83c0VIQnNKTzlCdmNUbWNOeWw4eVRFcDNVRmVob1dyenpDRmVDWGxCNUlybktISy0xZWFVb2xwX3ZTOFZUTzIweTBGUEd0YmNkQjFlM3RHTW5hSjFndTFnWHFtSExBODZKc0YxNm5lbXZwckZqdlc0UTk4dENQYk1uY0FjZlI4UTRvQ3RuZnZPdmh3OWN1YWJXaGc4NFVmaFpZbm53UGvSAewBQVVfeXFMTjJDMmRYaE1hbjZuZ2EzSlpHUmZBSm5QSmM2MlptN0lxYXJXTFBuWFZ6ZWhkSk9GRy1ZM3hhMmx3dW9OU0dXM1N4OXFEYWZKbm9fMWo4QVdjamx0ajVRM0V4Uzdkcm96UWhlSUcwZW81Mk1RbjZGbXlIcmVrejFPeVozNElNdk1aaFNuSG93RXZZN1Q0QUwtMWNWZXZ3bnRsbkVvYTYta3hNYzRtM0xJN3dISFU1bGNwR2dXWWRTeGFfYzQtbDJDNE9uZzBJWEJ2V01qaTNZV2E0eFJ2Qm95ci1veDFWY3dZbGQ2aFc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMkMyZFhoTWFuNm5nYTNKWkdSZkFKblBKYzYyWm03SXFhcldMUG5YVnplaGRKT0ZHLVkzeGEybHd1b05TR1czU3g5cURhZkpub18xajhBV2NqbHRqNVEzRXhTN2Ryb3pRaGVJRzBlbzUyTVFuNkZteUhyZWt6MU95WjM0SU12TVpoU25Ib3dFdlk3VDRBTC0xY1ZldndudGxuRW9hNi1reE1jNG0zTEk3d0hIVTVsY3BHZ1dZZFN4YV9jNC1sMkM0T25nMElYQnZXTWppM1lXYTR4UnZCb3lyLW94MVZjd1lsZDZoV9IB7AFBVV95cUxOMkMyZFhoTWFuNm5nYTNKWkdSZkFKblBKYzYyWm03SXFhcldMUG5YVnplaGRKT0ZHLVkzeGEybHd1b05TR1czU3g5cURhZkpub18xajhBV2NqbHRqNVEzRXhTN2Ryb3pRaGVJRzBlbzUyTVFuNkZteUhyZWt6MU95WjM0SU12TVpoU25Ib3dFdlk3VDRBTC0xY1ZldndudGxuRW9hNi1reE1jNG0zTEk3d0hIVTVsY3BHZ1dZZFN4YV9jNC1sMkM0T25nMElYQnZXTWppM1lXYTR4UnZCb3lyLW94MVZjd1lsZDZoVw?oc=5",
           "publishedAt": "2026-11-25T06:38:55.000Z",
           "tier": 1,
           "provider": "Google News IN-en",
@@ -3389,72 +3201,6 @@
       "live": true
     },
     {
-      "id": "live-mygiy3",
-      "headline": "Vodafone Idea Appoints Parthasarathy V S As Independent Director",
-      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "Senior-leadership developments can change governance, accountability and external narrative around Vodafone Idea Limited (Vi).",
-      "bucket": "watch",
-      "status": "developing",
-      "category": "Leadership",
-      "entityIds": [
-        "vi"
-      ],
-      "publishedAt": "2026-11-28T04:42:05.000Z",
-      "updatedAt": "2026-11-28T05:49:21.000Z",
-      "sources": [
-        {
-          "name": "BW People",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdGhiQmRqeWdkRXRlcm1qNDVMd0VHdDBTc3M1cFZKclJBLWUzcWtFSV82aVYySmctZWdQQXdqZUNmanNna3RnZ2RXMXo5RUFmcldrM3ViU3RHT3NOeW93WEFleF9iOGswY0ZrNFNuUjBFVlpXZVNBTmNfb3J1c3NCYjNxVFllYzlncWh0Y1VfTWNiTnFWN014VmF5djVhRVpjNC1NVTFB?oc=5",
-          "publishedAt": "2026-11-28T05:49:21.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "https://hrtoday.in/",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM25GVWw0bW0zeUtuTEZkUHJzZWlmeTM2OFdSQXlzU1puY0pqbFJsVXFDTklFcnUtWm5DR0lwbHBZbkN0SV9lNURScE1tWHlIUnIxQmxXeHpHOEdTZnlTNkllSTA3cUg5UV9TQW5QLVdyQkZhcHJlR3hrcFdqZjVZcXhHeW15OWJYNHlRRm9PMFFtNEE5ZWZtcm9RWFY?oc=5",
-          "publishedAt": "2026-11-28T04:42:05.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 2,
-      "intelligence": {
-        "materiality": 71,
-        "certainty": 48,
-        "momentum": 54,
-        "trendChange": 100,
-        "sentiment": 0,
-        "mediaTone": 0,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 4,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 51,
-          "p24": 62,
-          "p72": 73,
-          "drivers": [
-            "uncertainty may drive further coverage"
-          ],
-          "posture": "WATCH"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
       "id": "live-3xk4i",
       "headline": "UltraTech Cement Q4 results: कम कर्ज, ज्यादा मुनाफे से मजबूत होगी अल्ट्राटेक",
       "summary": "Published coverage across 3 distinct source domains identifies this development concerning UltraTech Cement Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
@@ -3500,7 +3246,7 @@
       "intelligence": {
         "materiality": 71,
         "certainty": 72,
-        "momentum": 18,
+        "momentum": 26,
         "trendChange": 0,
         "sentiment": 0,
         "mediaTone": 0,
@@ -3514,13 +3260,13 @@
         "reputationImpact": 4,
         "narrativeAlignment": 100,
         "prediction": {
-          "p6": 34,
-          "p24": 46,
-          "p72": 61,
+          "p6": 38,
+          "p24": 51,
+          "p72": 65,
           "drivers": [
             "incremental relevance with limited momentum"
           ],
-          "posture": "AMPLIFY"
+          "posture": "WATCH"
         }
       },
       "flags": [
@@ -3530,34 +3276,34 @@
       "live": true
     },
     {
-      "id": "live-1atiqom",
-      "headline": "ananya birla Photos",
+      "id": "live-1hx6994",
+      "headline": "'You've Called All You Exes: Ananya Birla To Ananya Panday After She Dialled Aditya Roy Kapur, Kartik Aaryan And Ishaan Khatter On Koffee With Karan 9",
       "summary": "Published coverage across 2 distinct source domains identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
       "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
       "bucket": "watch",
       "status": "strong",
-      "category": "Technology",
+      "category": "Corporate",
       "entityIds": [
         "ananya-birla"
       ],
-      "publishedAt": "2026-11-18T04:22:00.000Z",
-      "updatedAt": "2026-11-24T09:23:47.000Z",
+      "publishedAt": "2026-11-14T08:00:00.000Z",
+      "updatedAt": "2026-11-15T08:00:00.000Z",
       "sources": [
         {
-          "name": "The Times of India",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HcVN0c1ltcDhhLVVxb01KR0p6WE1LeTNlbnpRcnNPcEQtdUo3eEc0aXJWQkNVQno5MTVTMndKMXZINnMzdE1QblFTNWp1WkpqQmM5SThEVUhkeFc2c00yRFYzWXdIbkhuTGl0Zjdn?oc=5",
-          "publishedAt": "2026-11-18T04:22:00.000Z",
+          "name": "NDTV",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRVlSVzF0SzZ5VjhJQUxEMkZBVmphSWJ2T1Q0TzlOLUxtdHBDNGU0Qm80YmdZTXE0aVVENXFaS1diWVdiUUJnV2E2ck5lUE1PbzVVVXctcS1xaUVNNHZzN0x6NUQ1VFl1UnM4V2s5ZnVVZ29JeElPd2phU3JNUzJZVWM1cWtLLVhpbm1DUkVXTVlMTlhydkhBZl9hV1hYeXBZc1NvSnhEM29vT0laVmlOUWZYVUdmbDlreUl5WTFpeWhtRDTSAcsBQVVfeXFMTk53OV9NemtMdi1EODRBVE9kOU9jV0VwWjM2TkRiclUtNXowblQ1cFJ2X3NmaDNzS3JWMW1RTS1ISUd1cDhEMzNqOC14T05meGRZTXZya04walAwRldQdlJaOGc5bzhqLXlucGJpcHJBOFNSY1d3RS0wOWw2ZkhOUHhiZUtZV1hTZmdIMTdIX0h6NG5JeFB2TTFmOGFINXVGcE9JX0VFMDVXS1oxSjRhTzREZzlSOFhTOFE0OTZHeXNiR1NlN2lZWGNKcGs?oc=5",
+          "publishedAt": "2026-11-15T08:00:00.000Z",
           "tier": 1,
           "provider": "Google News IN-en",
           "channel": "news",
           "official": false
         },
         {
-          "name": "Nai Dunia",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOcHlOM19JUy1ucVJGMFQyc0FwVUdQYThiZWU2VGlCT0lSWWVlS000Z3JCblNodDlDMm40TmpOMlQ5OVpTYXlQUUI2NjY1c0tsTzJjdDBhbnF5OW5tM0Q4R19TZng4R3RoRThkQ2V5aGk4RFppSi1HNEZjRmZhUW1aWUFiTmpHX01yR21nSkVhSGlNTDZLREctS3V0djBjSWRxSFJKWTQ0a1d0RWw0ZTNOaDdTTklxeVZRb19wVVgyczB5bGxrSXdCZG1WVGhuQmhUME9CTm1BaG9TTUFmdDFQal9TUkdWNXc?oc=5",
-          "publishedAt": "2026-11-24T09:23:47.000Z",
+          "name": "ANI News",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOanVKRXVfaTQyLVpnektZMG5EWV9nSnFBWHI4ckNaamRidHZqTFZsTEZaR2RQdC1ZT2lsWTFzME1pSW9laWRLc1VxU1lWcXAySkYtRk5rOUl2NHJvZkswbFRRdkNNLW9CYm1BNXJ1THZpMHZaQjNmQmJZSm1TamFhbks5aFFnTzEzS04tWV9TWS1lNWIzbWtkNTRoUWs3YzBzVmhQUzktb0VNZjZvREo2T1Y4b1k0R3JLRnJNUmtqNXlybWJOMFFFX1dpblFpaGxIc1B4RVVBQ1RPSVlpX2Y1cm5yTzY4NExuSG1ldFAzSVhDNFF6dHJxRVJYdDJfUHZa?oc=5",
+          "publishedAt": "2026-11-14T08:00:00.000Z",
           "tier": 3,
-          "provider": "Google News IN-hi",
+          "provider": "Google News IN-en",
           "channel": "news",
           "official": false
         }
@@ -3585,82 +3331,6 @@
           "p72": 74,
           "drivers": [
             "promoter or senior-leadership involvement"
-          ],
-          "posture": "WATCH"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-p3ad8w",
-      "headline": "India's Grasim Industries posts profit surge on dividend income from UltraTech",
-      "summary": "Published coverage across 3 distinct source domains identifies this development concerning Grasim Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Grasim Industries Limited.",
-      "bucket": "watch",
-      "status": "strong",
-      "category": "Financial",
-      "entityIds": [
-        "grasim",
-        "ultratech"
-      ],
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-13T09:41:38.000Z",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVFJQk91Ni1KYVdJcDF0TUFUUkJjMlMwSExxd1pwR2hGTEVUZUllRVVWcjUyd2QxNEpkb0pZTGlrMGRNOVNiV0VvQ0hFc3BKb2h5OUs2LVlSZVY1bDJjMDduT3JRQTR3RFVsb0E4bUtsZjJQdjJxemdXOXdOS0NlaUlmZXhmLWluRVE1NjZTbDVvcHI1T0VIMVk2ME1teHM3QXRvMU1HaHZBa3pUeVBPOGRQSFRBU0Jj?oc=5",
-          "publishedAt": "2026-11-13T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQnQ5WHp5aEhLSmg1ME8wZHlRdXZfSmR5V1JMNjRQR2tKdGhDckFaMHM0THpKTUdDV1hfbHFzalg1UnJvNFo0VV8zYXFnT1RKSVM0RGRVWjI0QmtEcDdOdlJ6UERwcHZLVVJjdkFBWWhLRk84cU9hZm1tT2ZqdzJBQzk3WHJXOFFwT2xla0pIOXBmaUJfamxF?oc=5",
-          "publishedAt": "2026-11-13T09:41:38.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "www.marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQzMyVGdYOGJDZUVXMGZWZWdhV2pwbFcwLU9ST0xoQXVVNzV1NC1QRDZ5T01KelZnTUxRNnpYNF9lRVNYUUpPSmRlSEJHcmF6U0xBd203S00yN0NfaXZGRzQyS1lmMnZYVy04SE1JRjlNa2p5VG5NbXNncTlSRlIxbklWcEpXUVpYd0lKeXR3ak5JUW0wRDdYNmZiQU9IcXY0c0Y5RkR3RWRHN0tBQzkyNXE4SmJ4eUhLSWREckQ4Y0ZpVWdMeC1HQzRpYw?oc=5",
-          "publishedAt": "2026-11-13T09:24:15.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 3,
-      "intelligence": {
-        "materiality": 71,
-        "certainty": 72,
-        "momentum": 26,
-        "trendChange": 0,
-        "sentiment": 14,
-        "mediaTone": 14,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 11,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 38,
-          "p24": 51,
-          "p72": 65,
-          "drivers": [
-            "incremental relevance with limited momentum"
           ],
           "posture": "WATCH"
         }
@@ -3739,89 +3409,23 @@
       "live": true
     },
     {
-      "id": "live-vugu8t",
-      "headline": "Vodafone Idea SBI Loan: Vodafone Idea को ₹7,000 करोड़ का कर्ज दे सकता है SBI, जल्द जारी होगा मंजूरी पत्र %%sep%% %%enurl%% %%sep%% %%sitename%%",
-      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "This may alter Vodafone Idea Limited (Vi)'s capital allocation, ownership or strategic growth trajectory.",
-      "bucket": "watch",
-      "status": "strong",
-      "category": "Financial",
-      "entityIds": [
-        "vi"
-      ],
-      "publishedAt": "2026-11-13T08:00:00.000Z",
-      "updatedAt": "2026-11-22T12:24:00.000Z",
-      "sources": [
-        {
-          "name": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHdlampLMWl1M3lKUUV5SDE4MW8zREJBeDNxb1FmLUc5MmZlc3lqVDRrZXIzU2tKQ2w5UDluS2tqbWsza3ozU2FoQVpaVllub1dCeWd5TkV0TEZBWmZVSVBSZU5PSnJ2OFlud29QeVJEMU1ZZFdkQ2duV01ZbFItY2U3bkdZNndNMWNiQmNOcVY5aGw1QUJxZzUzSjhlZExCb0hWa2xBVURUQUp2d2tJQ21oSkhSdjc40gG-AUFVX3lxTE9fMnJwTnM2ZUJrZW55QTBWd3p2cklObVp5RnhXQ05sRmRZSlRRZ0JGdGpicUtVdWdZWjJsR2V0VFVQRWw5NmZrRmo5bDQwbHhmeGt3MXczYVg5VUQ4dWQ3Z2JPYVdtZHQ2aWFxZ2ViVEFlTTl4N01zb2JaXzhCeDZkSUczam5weDVGV2hkb2FQR3d2Z2R3b0IxMVhUZlY2SFctWTdZcHQ2S1hwelYzaGhIanhFVm4wd2psOV9ab1E?oc=5",
-          "publishedAt": "2026-11-22T12:24:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-hi",
-          "channel": "news",
-          "official": false
-        },
-        {
-          "name": "Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOampmQ1QzNGQ2NEFHMVpMSUpJWVkzdXB4YTNlV0FOOWZfeDJlcTJBcGpSOEExblU3cXNLN0FnbDBOeGR4dE9SZlVFcl9KaFNtRGxJNGxsT0xIbjJlZDMxSlRWWkQ2dEpZVF9BZ2FrekFIRmViZXBodExwelR2VExMMWdtNWJTQkQ1X3RJa0dEZDI5elJ6RElfM2ZSbmJXYV9ZR1M4bk9ZVDNFekgtTGlJOWRDalJBaTllbklpMHZtWXVCYUxWY2wzZHV6eW5hd9IB0wFBVV95cUxQSUw3MEhWMjFWeWdIZENxdHFyODlSMTdNdzJOWVh3b21seDdNaW8zSW9Rb0RERTc0czhsbHh0OVE1anBPOVNHV3UwRDYtaTk3S2RnNXVVYXJWaERVN0REcVE1RkozVE8yT0ZqMWN0cjdKUVFqay1jUnVwekFCajdKRmN1QUlLZFE3QlFyVG1BRUN2UjM4bWVYREtDbmxmOUlZZUJUZkhiMzBwTlFwNGFFWFF1VWVYeHBQUWJmeEpDX1RsMzRLREtpaGJTXzVBd0JMLUhN?oc=5",
-          "publishedAt": "2026-11-13T08:00:00.000Z",
-          "tier": 1,
-          "provider": "Google News IN-hi",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 1,
-      "intelligence": {
-        "materiality": 70,
-        "certainty": 68,
-        "momentum": 14,
-        "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 4,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 27,
-          "p24": 37,
-          "p72": 55,
-          "drivers": [
-            "incremental relevance with limited momentum"
-          ],
-          "posture": "AMPLIFY"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-vegdc6",
-      "headline": "From Billionaire Heiress To Bollywood Producer: Ananya Birla",
-      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
+      "id": "live-vxiegp",
+      "headline": "India’s Electric Truck Sales Surge 254% in 2026 as Tata Motors and UltraTech Expand Fleet Plans",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning UltraTech Cement Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of UltraTech Cement Limited.",
       "bucket": "watch",
       "status": "developing",
-      "category": "Corporate",
+      "category": "M&A",
       "entityIds": [
-        "ananya-birla"
+        "ultratech"
       ],
-      "publishedAt": "2026-11-20T14:56:33.000Z",
-      "updatedAt": "2026-11-20T14:56:33.000Z",
+      "publishedAt": "2026-11-21T06:33:58.000Z",
+      "updatedAt": "2026-11-21T06:33:58.000Z",
       "sources": [
         {
-          "name": "English Bombay Samachar",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZnotRlZaX2xPM0EzZThwLVYtSFk5dnZ5aFFXVnhZT3ZLVUJPcGpzWEY1TWRVaks2ZkR1QjFaSWlxbExVR2xHMHBxcm5JTFpaYjV6LWNHQk9qSkxJQmhGRTh0NGk1R3p3cm1TZmltWkJkWmI5eVoyOWZKWHgxelk0M0xJUGxrSFNabEkwclBtZG1GcmdQOVBpNkdleV84ckNBZWlSQTh3?oc=5",
-          "publishedAt": "2026-11-20T14:56:33.000Z",
+          "name": "Dalal Street Investment Journal",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFBUWmlKRTVKYVpRd0FyUjNSak4wNUVTSW0zSms0My0xWkp2c2lLUGd6cTJlVFlfaHJaQk9xZHpKaW5iaVFORi02VEdxMHJUX2k3US1NYWhNZTYwTkJBanRNU0k3YUg2VTkzYjhsaUJLbUZhRlRuek1fQlFaeXhYQTR0VFphVWY1dGFyZUIyeVROcDZsWmQ3UW9LckJSNHdfMUlvMDRaczhYblBTSHBxVEdQTVlYVThLMzluSEkyZDBqV3g2MkdXZlpvV1A5SzA4UDFYQnROOUdYZw?oc=5",
+          "publishedAt": "2026-11-21T06:33:58.000Z",
           "tier": 3,
           "provider": "Google News IN-en",
           "channel": "news",
@@ -3834,8 +3438,8 @@
         "certainty": 42,
         "momentum": 14,
         "trendChange": 0,
-        "sentiment": 0,
-        "mediaTone": 0,
+        "sentiment": 28,
+        "mediaTone": 28,
         "publicSentiment": {
           "score": null,
           "sampleSize": 0,
@@ -3843,65 +3447,7 @@
           "confidence": "unavailable",
           "coverage": "No open-public conversation samples in this event."
         },
-        "reputationImpact": 4,
-        "narrativeAlignment": 100,
-        "prediction": {
-          "p6": 36,
-          "p24": 50,
-          "p72": 64,
-          "drivers": [
-            "uncertainty may drive further coverage",
-            "promoter or senior-leadership involvement"
-          ],
-          "posture": "WATCH"
-        }
-      },
-      "flags": [
-        "live-signal",
-        "headline-derived"
-      ],
-      "live": true
-    },
-    {
-      "id": "live-82t8n5",
-      "headline": "Vodafone Idea tops in spam complaints, Jio records the least despite highest subscribers, reveals TRAI",
-      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
-      "whyItMatters": "This could affect Vodafone Idea Limited (Vi)'s regulatory, legal or financial position and merits verified senior-level awareness.",
-      "bucket": "watch",
-      "status": "developing",
-      "category": "Regulatory",
-      "entityIds": [
-        "vi"
-      ],
-      "publishedAt": "2026-11-14T08:00:00.000Z",
-      "updatedAt": "2026-11-14T08:00:00.000Z",
-      "sources": [
-        {
-          "name": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUE96SFhvbzNzZ3c4bktUTlhEcUhRNzNxM3F3VTVTeDN3TXhEY0VIWGhIUWQxLWUwT0pmWFFJOGtUWVdSY3JaeG9taUpuN05iRTVPWi01Yk0zb1p0aW5NM25jT1RoSzF5RV9LY2pERUtMZ1pudU16WDd3Tmczc3BSbzU5R3hEc0xpMzZvbnBueDBMTTVoN0pJb3F4NFVVcWItcjNfemNKSFo4bWZ0SEMxcWNQTXRzYzNHTFZCZFd1eGVsWnZvaUJNZFhaa2syZnRuS1A1U1M5eUI5WmlwZklmQ291ODdBQVczb2FROFF3?oc=5",
-          "publishedAt": "2026-11-14T08:00:00.000Z",
-          "tier": 3,
-          "provider": "Google News IN-en",
-          "channel": "news",
-          "official": false
-        }
-      ],
-      "sourceCount": 1,
-      "intelligence": {
-        "materiality": 70,
-        "certainty": 42,
-        "momentum": 14,
-        "trendChange": 0,
-        "sentiment": -1,
-        "mediaTone": -1,
-        "publicSentiment": {
-          "score": null,
-          "sampleSize": 0,
-          "channelCount": 0,
-          "confidence": "unavailable",
-          "coverage": "No open-public conversation samples in this event."
-        },
-        "reputationImpact": 3,
+        "reputationImpact": 19,
         "narrativeAlignment": 100,
         "prediction": {
           "p6": 23,
@@ -3964,6 +3510,179 @@
           "p6": 30,
           "p24": 41,
           "p72": 58,
+          "drivers": [
+            "incremental relevance with limited momentum"
+          ],
+          "posture": "AMPLIFY"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-5rqk8i",
+      "headline": "Ananya Birla on Ranveer Singh’s 'Pralay' and 'Main Vaapas Aaunga' Box-Office Run on ‘Koffee With Karan’",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Ananya Birla. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Ananya Birla.",
+      "bucket": "watch",
+      "status": "developing",
+      "category": "Corporate",
+      "entityIds": [
+        "ananya-birla"
+      ],
+      "publishedAt": "2026-11-20T11:59:50.000Z",
+      "updatedAt": "2026-11-20T11:59:50.000Z",
+      "sources": [
+        {
+          "name": "IMDb",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBaUVlMcEJLazlzNmM5M2UtYnJwMl96NHd3d3JVTEp1MUVTcWticUVOVl9OUU01LTFpVm5mNDFvRmJNVi0wNHhXVS1lekd1QQ?oc=5",
+          "publishedAt": "2026-11-20T11:59:50.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 1,
+      "intelligence": {
+        "materiality": 68,
+        "certainty": 42,
+        "momentum": 14,
+        "trendChange": 0,
+        "sentiment": 0,
+        "mediaTone": 0,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 3,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 34,
+          "p24": 48,
+          "p72": 63,
+          "drivers": [
+            "uncertainty may drive further coverage",
+            "promoter or senior-leadership involvement"
+          ],
+          "posture": "WATCH"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-3jma4h",
+      "headline": "Vodafone Idea leads telcos in spam complaints, bars over 47,000 numbers for violations: TRAI",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "This could affect Vodafone Idea Limited (Vi)'s regulatory, legal or financial position and merits verified senior-level awareness.",
+      "bucket": "watch",
+      "status": "strong",
+      "category": "Regulatory",
+      "entityIds": [
+        "vi"
+      ],
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "updatedAt": "2026-11-13T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTWQyR1E4N0FwOEdHSFM2ZmtCZlF2YnFwYmoxaHktc2NOVkJySUFnVmVjTUllR0ozX21sNnhYUVZCWUxFVEZIb1U4SF92RU5CQ3NHWEVyTTBjTE1QVWIxbWRtZ25lQ1FOVTRVUXc2ZW1pZ25neHhCUTZxaEtxOHNxcjZCUlZOWFI0V2daTzJlaUxsU2oxcWtWNjFLNHVQWFZYNDlsWDdrZTdPT01hUFdDNUsxY0dPNUxLUWFpRXNyZVM1OU9DSE5ZMVZwc19NOHNUNWw1OXF1S1V5T3hfTmJ30gHkAUFVX3lxTE11QTdqWktqcTRQNnpPUWlNQXA3OW5iU1JqX2VScXZveVlmTHdyQWZyZ3VOc0VNSFVPekVVYmJtUF83c2pKalM5NFczSlR0aGFWNnpBTkJMTkxkMEE1MmRwblBYbEFJdko5RXVMeUE3TXBHWXFJRnNhaWFVTWpIV1VfNGwyd0F5enN5ajl6ZWpTQ094WHpGREFQUVpFQURXZkRIXzMwdDNTOHZJQTBoakU2MElWODF4U0RoTWZhQjJ4Vi1ZQjdna0t3ek9XM1RXR2tKWVB5TFFSemRjQkliTUZjQmpubA?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 1,
+      "intelligence": {
+        "materiality": 68,
+        "certainty": 68,
+        "momentum": 14,
+        "trendChange": 0,
+        "sentiment": -16,
+        "mediaTone": -16,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": -6,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 26,
+          "p24": 35,
+          "p72": 53,
+          "drivers": [
+            "incremental relevance with limited momentum"
+          ],
+          "posture": "AMPLIFY"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-cjhyl2",
+      "headline": "Jio gets fewer spam complaints than Airtel and Vodafone Idea: TRAI data",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "This could affect Vodafone Idea Limited (Vi)'s regulatory, legal or financial position and merits verified senior-level awareness.",
+      "bucket": "watch",
+      "status": "strong",
+      "category": "Regulatory",
+      "entityIds": [
+        "vi",
+        "bharti-airtel"
+      ],
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "updatedAt": "2026-11-13T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "BusinessLine",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVkVCRkkwY3dkZkJ6V24zaWxQN29vOWh5M1I0cDVSSVowT1RuM3pVWllGU3hFeVVTZEl1YnNFVE9zdGtxVi0zSWRzbDVOS1lqTzhabFhKZ1U3eW0tclBaSEtmb2hXNUZDUWN3SGVqSG13Y2VQdTd3WWpxLWF2VGVjRnV4OFgwWE9kZjNIaHpheVZwVk14cXFGZEtKcEJNMXZWeEdXckllNEhGRG9kdU9KWldVSDlrR3NGYloxb1BVbmxib2N5QTh3eFZkbThQY3R6dld2NWs3TVVoTnlkbmQ1UDN4OGV2d9IB7AFBVV95cUxOaDBIa19YWl95Tm9YQ0Q1TTVLS1A0cEpkUGVreWdSRWZ1OWlHNkpLRS0waGNKVWxfcFRvbzVPZm1FNktVV05KWTIwYTdwYnBPZXpKYWN2R2JsZmg0QjRyNEJuaUlWYXdzU2NVNjhTUU93a0ZlRl8tUnBMZk5TT3pNNFhnWnFzVmcxQ0hUcnhkWEVNWVRzNzdzb1IzeVhGREZUMEFVUWo4OG13WTBkVWtVc2lvR0NKWUcwdUowVHVqNmR3bjZHVTdBTlJ5V3A4dnkzeFFkUFVBVTZzWmxaRnUxRzNwQjVwZkg4b3cxRw?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 1,
+      "intelligence": {
+        "materiality": 68,
+        "certainty": 68,
+        "momentum": 14,
+        "trendChange": 0,
+        "sentiment": -8,
+        "mediaTone": -8,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": -1,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 26,
+          "p24": 35,
+          "p72": 53,
           "drivers": [
             "incremental relevance with limited momentum"
           ],
@@ -4148,6 +3867,63 @@
       "live": true
     },
     {
+      "id": "live-6sazzu",
+      "headline": "Second time in 2 months, TRAI fines Vodafone Idea",
+      "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "This could affect Vodafone Idea Limited (Vi)'s regulatory, legal or financial position and merits verified senior-level awareness.",
+      "bucket": "watch",
+      "status": "strong",
+      "category": "Regulatory",
+      "entityIds": [
+        "vi"
+      ],
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "updatedAt": "2026-11-02T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "The Times of India",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSzhlckR6WFFZNEY4bUM3bE5YNnRNY3VIX19aR2JXRFdyYm1SallXekc0a05veWJZVC10eXV5SzRCQmRLUjZZc09SZVprWXhPcGxfTWlRZ0Z5dmxxa3BReVRVUmlTQzVmdzdxR2dMZUladFZERUVPVjdLeEYwdHViODdwZnJUZVU4VS1rYmxrM2xVUXhGZ0NwSlB1VEtpWkY3ZEw2QXlTaGlHMm9LMUwxa0dReUoxWTF5SW5KZ1dtRTZ1bWRlOE1rNVFVMlNHUlXSAdQBQVVfeXFMTWgwZDRnbExmenpzNzMzdEpaLUE4QlViOVoxMjV6OHZINTV6dXd4U1BaWjVhTFVLVkNvZU1tRTVjZ1Buekt5QmRzd0tvclJhTzItdHZmZ0xJOC0tOHZHRGZkc2NkU0ZwbTdNSnlTWUJaU25nZlgzMi1HbncwNEJnOU1xLXNuYlc4a2s1SUNGWTNGMkpXWXF2b19EdmNVRXJaT3ZUbTZqV3NpSkZBblVDZURVVEJpQ0dKT3l0cDBob19MZDF3a0tZWlJCRzZpVmQ2aEJKdlY?oc=5",
+          "publishedAt": "2026-11-02T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 1,
+      "intelligence": {
+        "materiality": 68,
+        "certainty": 68,
+        "momentum": 14,
+        "trendChange": 0,
+        "sentiment": -8,
+        "mediaTone": -8,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": -1,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 26,
+          "p24": 35,
+          "p72": 53,
+          "drivers": [
+            "incremental relevance with limited momentum"
+          ],
+          "posture": "AMPLIFY"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
       "id": "live-125gqmk",
       "headline": "Vodafone Idea News: वोडा आइडिया को लगा झटका, TRAI ₹89.16 लाख का जुर्माना, दिसंबर 2024 तिमाही से जुड़ा मामला",
       "summary": "Published coverage across 1 distinct source domain identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
@@ -4203,6 +3979,205 @@
         "headline-derived"
       ],
       "live": true
+    },
+    {
+      "id": "live-ig0td1",
+      "headline": "Vodafone Idea Spectrum Renewal Plans: मुंबई सर्कल में स्पेक्ट्रम रीन्यूअल नहीं कराएगी वोडा आइडिया",
+      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
+      "bucket": "watch",
+      "status": "strong",
+      "category": "Corporate",
+      "entityIds": [
+        "vi"
+      ],
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "updatedAt": "2026-11-25T17:04:50.000Z",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQm1mV012OGlQcldiVVkwNnM1YS1TWjZUaS1BV0FJbjJMUG43TGFQTHR4Y0xTSWkyWG9YUmtkQVRvbmoxUlZuZ2RYY01ZYlpjWDVQMHBIS0VVNTl5MnRjS3lkaVNMSER0eGQyV05JbFBUSW9ybkNxTHpKTlEzOWZLWjZSWUwzU1hDRzJodmJEN0lPVGxhZmxfQ0dRSUhWRVVyYk1abk9xQlFpbmRqSEgwNTZKN2tLdU44ckJ1eXhhbDE1VGJQRk1JdXJKamNKTlpwYjd3dW0ya9IB3AFBVV95cUxNd0F0Z2toTjExZ3pGUXpmYmxzbktFTnQzNVJLbGpmRVlTamRoMkF1NHpqUWt5RldqQndGMlQwRkRwa05YVHFGV0pkaDJaWWtEUjhGcmUyYW9kWVFrSzFTX0haZnhVWjRqMGJ5c3YxZTZ1WnRvUmxaaDdYYkdqNTJKSUpOa0o1cjAtVXdRNThkMlpCeWRGM2VxTWNRN01ZalVvMzE5NVZaX0xOLTFYbDN2Sl9tUncyNGl3QVpFVDl1d1g1YkZCWDFIZlBHRXJqT3dzWkF0RXRBTGM4ZkR2?oc=5",
+          "publishedAt": "2026-11-25T17:04:50.000Z",
+          "tier": 1,
+          "provider": "Google News IN-hi",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPX3VlQTVfSEQ3M1F4TVlxWkkzeUQ0QVNZcGtRZFd0Vi1Xd291YndNTFNzdnR2Uldwd0VyQnNpMVlNQnFYVHM1S2kxUHBaOW1DbWFNVVAzSG9lYVpnNlp3blRkU1dKa2pYUXh1WGw2Q0d0ckhWdnZCcW9aUTBCQkYxS3JvRGtLOWU3UEx1OVFUTV9YWHZLdTRvWUNzWG9zYWlSdkZBU2hVYlplVTNJWXBZdDREMzVzTFhQQnJlVGFGU2ZPRUJiOVV1eTc5d0xYbWczZWNaSGhhMUpoUdIB3wFBVV95cUxPZEZNUUFwc0xOYXFCckw2Q3ZIUEFPMGFSZEFSQ2xNVHh3R0o1enRCWF9SOWJrUVVVVF9HdFdZcXQzQ2ZZbnNmdzA1alRhQVhKZ0JvckFhSm5vZ3RtLWlrTTRYUkVDWUtuYWs1dnZHUXZlVFIyRGMwVmtPOEh3bGpKUXp6WkdiUEt4NG4wVGhMeUUyVXAyM2E2UEs3TjZtaHVkd1E4QjRxZzB2RkxrYkUyWlVIQjFtU3kzeHU2bENlaW9tSTVvb1dhSDlGY0RzZk1uOUVWUUY3d3c1b3lDRWxn?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 2,
+      "intelligence": {
+        "materiality": 67,
+        "certainty": 70,
+        "momentum": 20,
+        "trendChange": 0,
+        "sentiment": 0,
+        "mediaTone": 0,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 3,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 31,
+          "p24": 41,
+          "p72": 58,
+          "drivers": [
+            "incremental relevance with limited momentum"
+          ],
+          "posture": "AMPLIFY"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-p3ad8w",
+      "headline": "India's Grasim Industries posts profit surge on dividend income from UltraTech",
+      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Grasim Industries Limited. ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Grasim Industries Limited.",
+      "bucket": "watch",
+      "status": "strong",
+      "category": "Financial",
+      "entityIds": [
+        "grasim",
+        "ultratech"
+      ],
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "updatedAt": "2026-11-13T09:41:38.000Z",
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMVFJQk91Ni1KYVdJcDF0TUFUUkJjMlMwSExxd1pwR2hGTEVUZUllRVVWcjUyd2QxNEpkb0pZTGlrMGRNOVNiV0VvQ0hFc3BKb2h5OUs2LVlSZVY1bDJjMDduT3JRQTR3RFVsb0E4bUtsZjJQdjJxemdXOXdOS0NlaUlmZXhmLWluRVE1NjZTbDVvcHI1T0VIMVk2ME1teHM3QXRvMU1HaHZBa3pUeVBPOGRQSFRBU0Jj?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQnQ5WHp5aEhLSmg1ME8wZHlRdXZfSmR5V1JMNjRQR2tKdGhDckFaMHM0THpKTUdDV1hfbHFzalg1UnJvNFo0VV8zYXFnT1RKSVM0RGRVWjI0QmtEcDdOdlJ6UERwcHZLVVJjdkFBWWhLRk84cU9hZm1tT2ZqdzJBQzk3WHJXOFFwT2xla0pIOXBmaUJfamxF?oc=5",
+          "publishedAt": "2026-11-13T09:41:38.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 2,
+      "intelligence": {
+        "materiality": 67,
+        "certainty": 70,
+        "momentum": 20,
+        "trendChange": 0,
+        "sentiment": 14,
+        "mediaTone": 14,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": 11,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 31,
+          "p24": 41,
+          "p72": 58,
+          "drivers": [
+            "incremental relevance with limited momentum"
+          ],
+          "posture": "AMPLIFY"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
+    },
+    {
+      "id": "live-1umrb99",
+      "headline": "Vodafone Idea shares decline 3.5% on wider-than-expected loss in Q2",
+      "summary": "Published coverage across 2 distinct source domains identifies this development concerning Vodafone Idea Limited (Vi). ABG Pulse has grouped the available items as one event and retained every source link for verification. Live discovery may expose only headlines or short extracts, so details that are not consistent across the evidence remain unconfirmed rather than being completed by the system.",
+      "whyItMatters": "The subject has sufficient strategic, financial or reputation consequence to change today's picture of Vodafone Idea Limited (Vi).",
+      "bucket": "watch",
+      "status": "strong",
+      "category": "Financial",
+      "entityIds": [
+        "vi"
+      ],
+      "publishedAt": "2026-11-13T08:00:00.000Z",
+      "updatedAt": "2026-11-13T08:00:00.000Z",
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYkpGODItdFNhUjNLUzNvU08yWnZFWkJBamdUU0FRYXRzQXIxWHVoUVlPUVZvZmdOaW9iX09uY2oxZ0ZER0lzU1h0STh4NlJUSTVxemlpTWhqakVtT2plUXF4b2gtOHladDJIYmI0VE9FTmZhQ0F1ZGpERmVwTHdUWU9wa0o4bkNjMkhYMnJPcXBQdGlrcGFrdmN0UGI1NXJ4T3JXdEdEeF9ZSXl1RkxHNWRHS0JKTm00Z3RtRzVGMk5mVE9QbHg4cWUtdWVQeFNKbk9BdnpR0gHbAUFVX3lxTFBBYTZaTnNiTHJyTHNkQ19KRVl5VzlrM1FjTVJNQ1BUMWpuLWg1cEZfTFB2b21wX3Y0WW92czhFeUN1ejNSRkZTc1BSc1IwX0lmMlhGSkFqR29YZkN0U2trSXdfd0plUUthWlpqSnJ3MHNMRkpWT093TVhrZkRFU0V2T3VUSjlzZ3NzY2tsZHdseGNFdzA3NnZnSDcyOXFNSlNTVnNtd3k3SVBWSFpqSlZ2bnFUdXJkcUtrQ3Z3TVRUSE1WQWFfaW5XOW9MV3RmUlh3XzdRMjJINVJGSQ?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "tier": 1,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        },
+        {
+          "name": "Rediff MoneyWiz",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSW9hZkw4NTNDZXhmZzdGZzlhUjhRZzFZTFBoTlAwT2Z5d0JNWVBrc29ENXRHekd6OEdHUEQ3NkpVdFg0YmJkLTdla2J3OURvQW52cjE4Rng0N2swVEtweS1yUnhTZ3JQWlF5WTk3UGN2ZjR3UmtSZVhVUmk2Q3dWM1JfQUNfZFB0YzhJUXdkUkFjUGxQYU4zbUZ2YXJoclNlZlBON01DUlBnUdIBrwFBVV95cUxQSTdEaFhUc3lNbzhHZFAwTktlZ0dsbXlMR1E0N3lSUHZOc3RydHlRcG02ZVlxUWkwQU1JTVFnZ0w4TE5EdnY3THBIMEtzbkI2SW5EWl9rWGlGb1Y5ZXZaQ0x0ZFJhNkN3TzhyR3lNUHNyR2JOZ3FtSEpNd1REaEtER1JNUGZZekF0ZERfN3dFWUxVdlVKa0FOckN3Z3NmQ3JvWGZNNEcweUpMdFh6d2p3?oc=5",
+          "publishedAt": "2026-11-13T08:00:00.000Z",
+          "tier": 3,
+          "provider": "Google News IN-en",
+          "channel": "news",
+          "official": false
+        }
+      ],
+      "sourceCount": 2,
+      "intelligence": {
+        "materiality": 67,
+        "certainty": 70,
+        "momentum": 20,
+        "trendChange": 0,
+        "sentiment": -16,
+        "mediaTone": -16,
+        "publicSentiment": {
+          "score": null,
+          "sampleSize": 0,
+          "channelCount": 0,
+          "confidence": "unavailable",
+          "coverage": "No open-public conversation samples in this event."
+        },
+        "reputationImpact": -6,
+        "narrativeAlignment": 100,
+        "prediction": {
+          "p6": 31,
+          "p24": 41,
+          "p72": 58,
+          "drivers": [
+            "incremental relevance with limited momentum"
+          ],
+          "posture": "AMPLIFY"
+        }
+      },
+      "flags": [
+        "live-signal",
+        "headline-derived"
+      ],
+      "live": true
     }
   ],
   "entityUniverse": {
@@ -4222,7 +4197,7 @@
     "stakeholderScope": "Regulators, exchanges, courts, ratings agencies, lenders/JV partners, key sector competitors, industry bodies and material government ministries; stakeholders are matched only with ABG context."
   },
   "meta": {
-    "scannedAt": "2026-11-28T10:19:07.518Z",
+    "scannedAt": "2026-11-28T18:27:44.054Z",
     "deliveryMode": "governed-snapshot",
     "providers": [
       "GDELT",
@@ -4288,7 +4263,7 @@
         ],
         "missingIds": [],
         "reconciled": true,
-        "checkedAt": "2026-11-28T10:16:01.104Z"
+        "checkedAt": "2026-11-28T18:25:07.762Z"
       },
       {
         "kind": "registry-audit",
@@ -4341,11 +4316,11 @@
         ],
         "missingIds": [],
         "reconciled": true,
-        "checkedAt": "2026-11-28T10:16:01.342Z"
+        "checkedAt": "2026-11-28T18:25:07.812Z"
       }
     ],
     "registryReconciled": true,
-    "successfulQueries": 33,
+    "successfulQueries": 32,
     "sourceChecks": [
       {
         "name": "group-family:gdelt",
@@ -4361,7 +4336,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 100,
+        "itemCount": 66,
         "registryAudit": null,
         "error": ""
       },
@@ -4370,7 +4345,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 33,
+        "itemCount": 34,
         "registryAudit": null,
         "error": ""
       },
@@ -4424,7 +4399,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 42,
+        "itemCount": 75,
         "registryAudit": null,
         "error": ""
       },
@@ -4460,7 +4435,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 80,
+        "itemCount": 100,
         "registryAudit": null,
         "error": ""
       },
@@ -4523,7 +4498,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 55,
+        "itemCount": 100,
         "registryAudit": null,
         "error": ""
       },
@@ -4532,7 +4507,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 65,
+        "itemCount": 54,
         "registryAudit": null,
         "error": ""
       },
@@ -4586,7 +4561,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 10,
+        "itemCount": 17,
         "registryAudit": null,
         "error": ""
       },
@@ -4631,7 +4606,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 10,
+        "itemCount": 11,
         "registryAudit": null,
         "error": ""
       },
@@ -4658,7 +4633,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 51,
+        "itemCount": 52,
         "registryAudit": null,
         "error": ""
       },
@@ -4748,7 +4723,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 40,
+        "itemCount": 8,
         "registryAudit": null,
         "error": ""
       },
@@ -4775,7 +4750,7 @@
         "provider": "Google News",
         "ok": true,
         "status": "healthy",
-        "itemCount": 10,
+        "itemCount": 9,
         "registryAudit": null,
         "error": ""
       },
@@ -4856,7 +4831,7 @@
           ],
           "missingIds": [],
           "reconciled": true,
-          "checkedAt": "2026-11-28T10:16:01.104Z"
+          "checkedAt": "2026-11-28T18:25:07.762Z"
         },
         "error": ""
       },
@@ -4917,7 +4892,7 @@
           ],
           "missingIds": [],
           "reconciled": true,
-          "checkedAt": "2026-11-28T10:16:01.342Z"
+          "checkedAt": "2026-11-28T18:25:07.812Z"
         },
         "error": ""
       },
@@ -5005,11 +4980,11 @@
       {
         "name": "birla-cellulose-news",
         "provider": "Official source",
-        "ok": true,
-        "status": "healthy",
+        "ok": false,
+        "status": "failed",
         "itemCount": 0,
         "registryAudit": null,
-        "error": ""
+        "error": "Source check exceeded 7000ms"
       },
       {
         "name": "essel-mining-news",
@@ -5039,15 +5014,15 @@
         "error": ""
       }
     ],
-    "rawArticleCount": 1029,
-    "freshArticleCount": 659,
-    "articleCount": 474,
-    "rejectedArticleCount": 185,
+    "rawArticleCount": 1059,
+    "freshArticleCount": 699,
+    "articleCount": 508,
+    "rejectedArticleCount": 191,
     "rejectionReasons": {
-      "no_abg_entity": 164,
-      "routine_market_advice": 13,
-      "entity_only_in_snippet": 7,
-      "price_movement_without_event": 1
+      "no_abg_entity": 162,
+      "routine_market_advice": 21,
+      "price_movement_without_event": 3,
+      "entity_only_in_snippet": 5
     },
     "eventCount": 60,
     "publicConversationItems": 0,
@@ -5216,19 +5191,24 @@
       },
       {
         "provider": "Official source",
+        "query": "birla-cellulose-news",
+        "error": "Source check exceeded 7000ms"
+      },
+      {
+        "provider": "Official source",
         "query": "essel-mining-news",
         "error": "essel-mining-news: official 403"
       }
     ],
-    "windowStart": "2026-10-29T10:16:00.065Z",
-    "windowEnd": "2026-11-28T10:16:00.065Z",
-    "requestedWindowStart": "2026-10-29T10:16:00.065Z",
+    "windowStart": "2026-10-29T18:25:06.429Z",
+    "windowEnd": "2026-11-28T18:25:06.429Z",
+    "requestedWindowStart": "2026-10-29T18:25:06.429Z",
     "windowCapped": false,
-    "snapshotGeneratedAt": "2026-11-28T10:16:00.065Z",
-    "snapshotExpiresAt": "2026-11-28T11:46:00.065Z",
-    "snapshotSuccessRatio": 0.5077,
+    "snapshotGeneratedAt": "2026-11-28T18:25:06.429Z",
+    "snapshotExpiresAt": "2026-11-28T19:55:06.429Z",
+    "snapshotSuccessRatio": 0.4923,
     "snapshotMinimumSuccessRatio": 0.2,
     "sourceCommit": "9010adc06f361ad55adb3da21f95519b3a98febb",
-    "workflowRunId": "46134340583"
+    "workflowRunId": "46175731928"
   }
 }
