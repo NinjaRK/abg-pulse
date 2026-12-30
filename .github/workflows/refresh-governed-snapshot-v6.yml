@@ -1,14 +1,7 @@
 name: Refresh governed ABG Pulse snapshot
 
 on:
-  schedule:
-    - cron: '7,37 * * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/refresh-governed-snapshot-v6.yml'
-      - 'scripts/generate-governed-snapshot-v6.mjs'
 
 permissions:
   contents: write

@@ -1,22 +1,6 @@
 name: Refresh ABG Pulse governed snapshot
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/refresh-live-snapshot.yml'
-      - 'scripts/refresh-live-snapshot.mjs'
-      - 'lib/live-snapshot.mjs'
-      - 'lib/data-integrity.mjs'
-      - 'scripts/verify-data-generation.mjs'
-      - 'api/scan.js'
-      - 'core.mjs'
-      - 'official.mjs'
-      - 'config/**'
-      - 'data/entities.json'
-      - 'data/source-registry.json'
-  schedule:
-    - cron: '7,37 * * * *'
   workflow_dispatch:
 
 permissions:

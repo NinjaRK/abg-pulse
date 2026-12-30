@@ -1,16 +1,7 @@
 name: Refresh direct authoritative source wave one
 
 on:
-  schedule:
-    - cron: '12,42 * * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/refresh-authoritative-wave1.yml'
-      - 'config/authoritative-sources-wave1.json'
-      - 'lib/authoritative-sources.mjs'
-      - 'scripts/refresh-authoritative-wave1.mjs'
 
 permissions:
   contents: write

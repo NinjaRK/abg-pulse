@@ -1,22 +1,7 @@
 name: Refresh claim-level evidence graph
 
 on:
-  schedule:
-    - cron: '22,52 * * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/refresh-claim-evidence.yml'
-      - 'lib/claim-evidence.mjs'
-      - 'scripts/build-claim-evidence-snapshot.mjs'
-      - 'tests/claim-evidence.test.mjs'
-      - 'api/claims.js'
-      - 'tests/claims-api.test.mjs'
-      - 'lib/live-snapshot.mjs'
-      - 'lib/data-integrity.mjs'
-      - 'scripts/verify-data-generation.mjs'
-      - 'tests/live-feed-integration.test.mjs'
 
 permissions:
   contents: write
